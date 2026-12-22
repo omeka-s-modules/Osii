@@ -1,6 +1,10 @@
 <?php
 namespace Osii\Stdlib;
 
+// set() keeps each map in a property named after it (for example
+// $this->items), created on first use. PHP 8.2 deprecates that unless the
+// class allows it.
+#[\AllowDynamicProperties]
 class Mappings
 {
     /**

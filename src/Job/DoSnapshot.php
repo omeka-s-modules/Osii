@@ -29,7 +29,7 @@ class DoSnapshot extends AbstractOsiiJob
         // Iterate remote items.
         $endpoint = sprintf('%s/items', $this->getImportEntity()->getRootEndpoint());
         $client = $this->getApiClient($endpoint);
-        parse_str($this->getImportEntity()->getRemoteQuery(), $query);
+        parse_str($this->getImportEntity()->getRemoteQuery() ?? '', $query);
         $query['sort_by'] = 'id';
         $query['sort_order'] = 'asc';
         $query['per_page'] = 50;

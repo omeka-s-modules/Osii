@@ -24,13 +24,13 @@ class ResourceValues extends AbstractResourceMapper
                     continue;
                 }
                 $localPropertyId = $mappings->get('properties', $remoteValueAnnotation['property_id']);
-                $localValueAnnotations[$localPropertyId][] = $remoteValueAnnotation;
+                $localValueAnnotations[$localPropertyId ?? ''][] = $remoteValueAnnotation;
             }
             if ($localValueAnnotations) {
                 $remoteValue['@annotation'] = $localValueAnnotations;
             }
             $localPropertyId = $mappings->get('properties', $remoteValue['property_id']);
-            $localResource[$localPropertyId][] = $remoteValue;
+            $localResource[$localPropertyId ?? ''][] = $remoteValue;
         }
         return $localResource;
     }
