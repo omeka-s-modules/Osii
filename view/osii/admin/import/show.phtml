@@ -90,9 +90,9 @@ echo $this->sectionNav([
             <tr>
                 <td>
                     <?php if ($remoteDataType['label']): ?>
-                    <?php echo sprintf('%s — %s', $remoteDataTypeId, $remoteDataType['label']); ?>
+                    <?php echo $this->escapeHtml(sprintf('%s — %s', $remoteDataTypeId, $remoteDataType['label'])); ?>
                     <?php else: ?>
-                    <?php echo $remoteDataTypeId; ?>
+                    <?php echo $this->escapeHtml($remoteDataTypeId); ?>
                     <?php endif; ?>
                     <input type="hidden"
                         name="<?php echo $this->escapeHtml(sprintf('data_type_map[%s][remote]', $index)); ?>"
@@ -134,7 +134,7 @@ echo $this->sectionNav([
         <?php foreach ($remoteTemplates as $remoteTemplateId => $remoteTemplate): ?>
             <tr>
                 <td>
-                    <?php echo $remoteTemplate['label']; ?>
+                    <?php echo $this->escapeHtml((string) $remoteTemplate['label']); ?>
                     <input type="hidden"
                         name="<?php echo $this->escapeHtml(sprintf('template_map[%s][remote]', $index)); ?>"
                         value="<?php echo $this->escapeHtml($remoteTemplateId); ?>">
@@ -173,7 +173,7 @@ echo $this->sectionNav([
         <tbody>
         <?php foreach ($remoteMediaIngesters as $remoteMediaIngesterId => $remoteMediaIngester): ?>
             <tr>
-                <td><?php echo $remoteMediaIngesterId; ?></td>
+                <td><?php echo $this->escapeHtml($remoteMediaIngesterId); ?></td>
                 <td><?php echo $remoteMediaIngester['count']; ?></td>
                 <td><?php echo $this->osii()->hasMediaIngesterMapper($remoteMediaIngesterId) ? sprintf('<span style="color: green">%s</span>', $this->translate('Yes')) : sprintf('<span style="color: red">%s</span>', $this->translate('No')); ?></td>
             </tr>
@@ -192,8 +192,8 @@ echo $this->sectionNav([
     <?php foreach ($remoteProperties as $vocabularyId => $properties): ?>
     <?php $vocabulary = $import->snapshotVocabularies()[$vocabularyId]; ?>
     <ul>
-        <li><?php echo sprintf($this->translate('Vocabulary label: %s'), $vocabulary['label']); ?></li>
-        <li><?php echo sprintf($this->translate('Vocabulary namespace URI: %s'), $vocabulary['namespace_uri']); ?></li>
+        <li><?php echo sprintf($this->translate('Vocabulary label: %s'), $this->escapeHtml((string) $vocabulary['label'])); ?></li>
+        <li><?php echo sprintf($this->translate('Vocabulary namespace URI: %s'), $this->escapeHtml((string) $vocabulary['namespace_uri'])); ?></li>
     </ul>
     <table class="tablesaw" data-tablesaw-mode="stack">
         <thead>
@@ -208,8 +208,8 @@ echo $this->sectionNav([
         <?php foreach ($properties as $propertyId => $property): ?>
             <?php $propertyUri = sprintf('%s%s', $vocabulary['namespace_uri'], $property['local_name']); ?>
             <tr>
-                <td><?php echo $property['local_name']; ?></td>
-                <td><?php echo $property['label']; ?></td>
+                <td><?php echo $this->escapeHtml((string) $property['local_name']); ?></td>
+                <td><?php echo $this->escapeHtml((string) $property['label']); ?></td>
                 <td><?php echo $property['count']; ?></td>
                 <td><?php echo $this->osii()->hasProperty($propertyUri) ? sprintf('<span style="color: green">%s</span>', $this->translate('Yes')) : sprintf('<span style="color: red">%s</span>', $this->translate('No')); ?></td>
             </tr>
@@ -229,8 +229,8 @@ echo $this->sectionNav([
     <?php foreach ($remoteClasses as $vocabularyId => $classes): ?>
     <?php $vocabulary = $import->snapshotVocabularies()[$vocabularyId]; ?>
     <ul>
-        <li><?php echo sprintf($this->translate('Vocabulary label: %s'), $vocabulary['label']); ?></li>
-        <li><?php echo sprintf($this->translate('Vocabulary namespace URI: %s'), $vocabulary['namespace_uri']); ?></li>
+        <li><?php echo sprintf($this->translate('Vocabulary label: %s'), $this->escapeHtml((string) $vocabulary['label'])); ?></li>
+        <li><?php echo sprintf($this->translate('Vocabulary namespace URI: %s'), $this->escapeHtml((string) $vocabulary['namespace_uri'])); ?></li>
     </ul>
     <table class="tablesaw" data-tablesaw-mode="stack">
         <thead>
@@ -245,8 +245,8 @@ echo $this->sectionNav([
         <?php foreach ($classes as $classId => $class): ?>
             <?php $classUri = sprintf('%s%s', $vocabulary['namespace_uri'], $class['local_name']); ?>
             <tr>
-                <td><?php echo $class['local_name']; ?></td>
-                <td><?php echo $class['label']; ?></td>
+                <td><?php echo $this->escapeHtml((string) $class['local_name']); ?></td>
+                <td><?php echo $this->escapeHtml((string) $class['label']); ?></td>
                 <td><?php echo $class['count']; ?></td>
                 <td><?php echo $this->osii()->hasClass($classUri) ? sprintf('<span style="color: green">%s</span>', $this->translate('Yes')) : sprintf('<span style="color: red">%s</span>', $this->translate('No')); ?></td>
             </tr>
@@ -344,28 +344,28 @@ echo $this->sectionNav([
     <h3><?php echo $this->translate('Import metadata'); ?></h3>
     <div class="meta-group">
         <h4><?php echo $this->translate('Root endpoint'); ?></h4>
-        <div class="value"><?php echo $import->rootEndpoint(); ?></div>
+        <div class="value"><?php echo $this->escapeHtml($import->rootEndpoint()); ?></div>
     </div>
     <div class="meta-group">
         <h4><?php echo $this->translate('Query'); ?></h4>
-        <div class="value"><?php echo $import->remoteQuery() ?: $this->translate('[n/a]'); ?></div>
+        <div class="value"><?php echo $this->escapeHtml($import->remoteQuery()) ?: $this->translate('[n/a]'); ?></div>
     </div>
     <div class="meta-group">
         <h4><?php echo $this->translate('Key identity'); ?></h4>
-        <div class="value"><?php echo $import->keyIdentity() ?: $this->translate('[n/a]'); ?></div>
+        <div class="value"><?php echo $this->escapeHtml($import->keyIdentity()) ?: $this->translate('[n/a]'); ?></div>
     </div>
     <div class="meta-group">
         <h4><?php echo $this->translate('Key credential'); ?></h4>
-        <div class="value"><?php echo $import->keyCredential() ?: $this->translate('[n/a]'); ?></div>
+        <div class="value"><?php echo $this->escapeHtml($import->keyCredential()) ?: $this->translate('[n/a]'); ?></div>
     </div>
     <div class="meta-group">
         <h4><?php echo $this->translate('Import label'); ?></h4>
-        <div class="value"><?php echo $import->label(); ?></div>
+        <div class="value"><?php echo $this->escapeHtml($import->label()); ?></div>
     </div>
     <div class="meta-group">
         <?php $localItemSet = $import->localItemSet(); ?>
         <h4><?php echo $this->translate('Item set'); ?></h4>
-        <div class="value"><?php echo $localItemSet ? $localItemSet->title() : $this->translate('[n/a]'); ?></div>
+        <div class="value"><?php echo $localItemSet ? $this->escapeHtml($localItemSet->title()) : $this->translate('[n/a]'); ?></div>
     </div>
     <div class="meta-group">
         <h4><?php echo $this->translate('Exclude media'); ?></h4>
@@ -381,7 +381,7 @@ echo $this->sectionNav([
     </div>
     <div class="meta-group">
         <h4><?php echo $this->translate('Add remote site URL'); ?></h4>
-        <div class="value"><?php echo $import->sourceSite() ?: $this->translate('[no]'); ?></div>
+        <div class="value"><?php echo $this->escapeHtml($import->sourceSite()) ?: $this->translate('[no]'); ?></div>
     </div>
     <div class="meta-group">
         <h4><?php echo $this->translate('Add remote resource URL'); ?></h4>
