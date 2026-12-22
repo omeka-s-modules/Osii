@@ -12,7 +12,7 @@ interface MediaIngesterMapperInterface
      * @param array $remoteResource
      * @return array
      */
-    public function mapForCreate(array $localResource, array $remoteResource) : array;
+    public function mapForCreate(array $localResource, array $remoteResource): array;
 
     /**
      * Map for update operation.
@@ -24,5 +24,5 @@ interface MediaIngesterMapperInterface
      * @param array $remoteResource
      * @return array
      */
-    public function mapForUpdate(array $localResource, array $remoteResource) : array;
+    public function mapForUpdate(array $localResource, array $remoteResource): array;
 }

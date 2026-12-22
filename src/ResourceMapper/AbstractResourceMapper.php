@@ -18,7 +18,7 @@ abstract class AbstractResourceMapper implements ResourceMapperInterface
     /**
      * @return JobInterface
      */
-    public function getJob() : JobInterface
+    public function getJob(): JobInterface
     {
         return $this->job;
     }
@@ -27,7 +27,7 @@ abstract class AbstractResourceMapper implements ResourceMapperInterface
      * @param array $remoteResource
      * @return array
      */
-    public function prepareResource(array $remoteResource) : array
+    public function prepareResource(array $remoteResource): array
     {
         return $remoteResource;
     }

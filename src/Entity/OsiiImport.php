@@ -49,12 +49,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $owner;
 
-    public function setOwner(?User $owner = null) : void
+    public function setOwner(?User $owner = null): void
     {
         $this->owner = $owner;
     }
 
-    public function getOwner() : ?User
+    public function getOwner(): ?User
     {
         return $this->owner;
     }
@@ -70,12 +70,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $localItemSet;
 
-    public function setLocalItemSet(?ItemSet $localItemSet = null) : void
+    public function setLocalItemSet(?ItemSet $localItemSet = null): void
     {
         $this->localItemSet = $localItemSet;
     }
 
-    public function getLocalItemSet() : ?ItemSet
+    public function getLocalItemSet(): ?ItemSet
     {
         return $this->localItemSet;
     }
@@ -91,12 +91,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotJob;
 
-    public function setSnapshotJob(?Job $snapshotJob = null) : void
+    public function setSnapshotJob(?Job $snapshotJob = null): void
     {
         $this->snapshotJob = $snapshotJob;
     }
 
-    public function getSnapshotJob() : ?Job
+    public function getSnapshotJob(): ?Job
     {
         return $this->snapshotJob;
     }
@@ -112,12 +112,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $importJob;
 
-    public function setImportJob(?Job $importJob = null) : void
+    public function setImportJob(?Job $importJob = null): void
     {
         $this->importJob = $importJob;
     }
 
-    public function getImportJob() : ?Job
+    public function getImportJob(): ?Job
     {
         return $this->importJob;
     }
@@ -131,12 +131,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $label;
 
-    public function setLabel(string $label) : void
+    public function setLabel(string $label): void
     {
         $this->label = $label;
     }
 
-    public function getLabel() : string
+    public function getLabel(): string
     {
         return $this->label;
     }
@@ -149,12 +149,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $rootEndpoint;
 
-    public function setRootEndpoint(string $rootEndpoint) : void
+    public function setRootEndpoint(string $rootEndpoint): void
     {
         $this->rootEndpoint = $rootEndpoint;
     }
 
-    public function getRootEndpoint() : string
+    public function getRootEndpoint(): string
     {
         return $this->rootEndpoint;
     }
@@ -168,13 +168,13 @@ class OsiiImport extends AbstractEntity
      */
     protected $keyIdentity;
 
-    public function setKeyIdentity(?string $keyIdentity) : void
+    public function setKeyIdentity(?string $keyIdentity): void
     {
         $keyIdentity = trim($keyIdentity);
         $this->keyIdentity = $keyIdentity ?: null;
     }
 
-    public function getKeyIdentity() : ?string
+    public function getKeyIdentity(): ?string
     {
         return $this->keyIdentity;
     }
@@ -188,13 +188,13 @@ class OsiiImport extends AbstractEntity
      */
     protected $keyCredential;
 
-    public function setKeyCredential(?string $keyCredential) : void
+    public function setKeyCredential(?string $keyCredential): void
     {
         $keyCredential = trim($keyCredential);
         $this->keyCredential = $keyCredential ?: null;
     }
 
-    public function getKeyCredential() : ?string
+    public function getKeyCredential(): ?string
     {
         return $this->keyCredential;
     }
@@ -207,14 +207,14 @@ class OsiiImport extends AbstractEntity
      */
     protected $remoteQuery;
 
-    public function setRemoteQuery(?string $remoteQuery) : void
+    public function setRemoteQuery(?string $remoteQuery): void
     {
         $remoteQuery = trim($remoteQuery);
         $remoteQuery = ltrim($remoteQuery, '?');
         $this->remoteQuery = $remoteQuery ?: null;
     }
 
-    public function getRemoteQuery() : ?string
+    public function getRemoteQuery(): ?string
     {
         return $this->remoteQuery;
     }
@@ -227,12 +227,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $excludeMedia = false;
 
-    public function setExcludeMedia($excludeMedia) : void
+    public function setExcludeMedia($excludeMedia): void
     {
         $this->excludeMedia = (bool) $excludeMedia;
     }
 
-    public function getExcludeMedia() : bool
+    public function getExcludeMedia(): bool
     {
         return $this->excludeMedia;
     }
@@ -245,12 +245,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $excludeItemSets = false;
 
-    public function setExcludeItemSets($excludeItemSets) : void
+    public function setExcludeItemSets($excludeItemSets): void
     {
         $this->excludeItemSets = (bool) $excludeItemSets;
     }
 
-    public function getExcludeItemSets() : bool
+    public function getExcludeItemSets(): bool
     {
         return $this->excludeItemSets;
     }
@@ -263,12 +263,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $keepRemovedResources = false;
 
-    public function setKeepRemovedResources($keepRemovedResources) : void
+    public function setKeepRemovedResources($keepRemovedResources): void
     {
         $this->keepRemovedResources = (bool) $keepRemovedResources;
     }
 
-    public function getKeepRemovedResources() : bool
+    public function getKeepRemovedResources(): bool
     {
         return $this->keepRemovedResources;
     }
@@ -281,12 +281,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $addSourceResource = false;
 
-    public function setAddSourceResource($addSourceResource) : void
+    public function setAddSourceResource($addSourceResource): void
     {
         $this->addSourceResource = (bool) $addSourceResource;
     }
 
-    public function getAddSourceResource() : bool
+    public function getAddSourceResource(): bool
     {
         return $this->addSourceResource;
     }
@@ -299,13 +299,13 @@ class OsiiImport extends AbstractEntity
      */
     protected $sourceSite;
 
-    public function setSourceSite(string $sourceSite) : void
+    public function setSourceSite(string $sourceSite): void
     {
         $sourceSite = trim($sourceSite);
         $this->sourceSite = $sourceSite ?: null;
     }
 
-    public function getSourceSite() : ?string
+    public function getSourceSite(): ?string
     {
         return $this->sourceSite;
     }
@@ -318,12 +318,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotItems;
 
-    public function setSnapshotItems(?array $snapshotItems) : void
+    public function setSnapshotItems(?array $snapshotItems): void
     {
         $this->snapshotItems = $snapshotItems;
     }
 
-    public function getSnapshotItems() : ?array
+    public function getSnapshotItems(): ?array
     {
         return $this->snapshotItems;
     }
@@ -336,12 +336,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotMedia;
 
-    public function setSnapshotMedia(?array $snapshotMedia) : void
+    public function setSnapshotMedia(?array $snapshotMedia): void
     {
         $this->snapshotMedia = $snapshotMedia;
     }
 
-    public function getSnapshotMedia() : ?array
+    public function getSnapshotMedia(): ?array
     {
         return $this->snapshotMedia;
     }
@@ -354,12 +354,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotItemSets;
 
-    public function setSnapshotItemSets(?array $snapshotItemSets) : void
+    public function setSnapshotItemSets(?array $snapshotItemSets): void
     {
         $this->snapshotItemSets = $snapshotItemSets;
     }
 
-    public function getSnapshotItemSets() : ?array
+    public function getSnapshotItemSets(): ?array
     {
         return $this->snapshotItemSets;
     }
@@ -372,12 +372,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotDataTypes;
 
-    public function setSnapshotDataTypes(?array $snapshotDataTypes) : void
+    public function setSnapshotDataTypes(?array $snapshotDataTypes): void
     {
         $this->snapshotDataTypes = $snapshotDataTypes;
     }
 
-    public function getSnapshotDataTypes() : ?array
+    public function getSnapshotDataTypes(): ?array
     {
         return $this->snapshotDataTypes;
     }
@@ -390,12 +390,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotProperties;
 
-    public function setSnapshotProperties(?array $snapshotProperties) : void
+    public function setSnapshotProperties(?array $snapshotProperties): void
     {
         $this->snapshotProperties = $snapshotProperties;
     }
 
-    public function getSnapshotProperties() : ?array
+    public function getSnapshotProperties(): ?array
     {
         return $this->snapshotProperties;
     }
@@ -408,12 +408,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotClasses;
 
-    public function setSnapshotClasses(?array $snapshotClasses) : void
+    public function setSnapshotClasses(?array $snapshotClasses): void
     {
         $this->snapshotClasses = $snapshotClasses;
     }
 
-    public function getSnapshotClasses() : ?array
+    public function getSnapshotClasses(): ?array
     {
         return $this->snapshotClasses;
     }
@@ -426,12 +426,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotVocabularies;
 
-    public function setSnapshotVocabularies(?array $snapshotVocabularies) : void
+    public function setSnapshotVocabularies(?array $snapshotVocabularies): void
     {
         $this->snapshotVocabularies = $snapshotVocabularies;
     }
 
-    public function getSnapshotVocabularies() : ?array
+    public function getSnapshotVocabularies(): ?array
     {
         return $this->snapshotVocabularies;
     }
@@ -444,12 +444,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotTemplates;
 
-    public function setSnapshotTemplates(?array $snapshotTemplates) : void
+    public function setSnapshotTemplates(?array $snapshotTemplates): void
     {
         $this->snapshotTemplates = $snapshotTemplates;
     }
 
-    public function getSnapshotTemplates() : ?array
+    public function getSnapshotTemplates(): ?array
     {
         return $this->snapshotTemplates;
     }
@@ -462,12 +462,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotMediaIngesters;
 
-    public function setSnapshotMediaIngesters(?array $snapshotMediaIngesters) : void
+    public function setSnapshotMediaIngesters(?array $snapshotMediaIngesters): void
     {
         $this->snapshotMediaIngesters = $snapshotMediaIngesters;
     }
 
-    public function getSnapshotMediaIngesters() : ?array
+    public function getSnapshotMediaIngesters(): ?array
     {
         return $this->snapshotMediaIngesters;
     }
@@ -480,12 +480,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $dataTypeMap;
 
-    public function setDataTypeMap(?array $dataTypeMap) : void
+    public function setDataTypeMap(?array $dataTypeMap): void
     {
         $this->dataTypeMap = $dataTypeMap;
     }
 
-    public function getDataTypeMap() : ?array
+    public function getDataTypeMap(): ?array
     {
         return $this->dataTypeMap;
     }
@@ -498,12 +498,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $templateMap;
 
-    public function setTemplateMap(?array $templateMap) : void
+    public function setTemplateMap(?array $templateMap): void
     {
         $this->templateMap = $templateMap;
     }
 
-    public function getTemplateMap() : ?array
+    public function getTemplateMap(): ?array
     {
         return $this->templateMap;
     }
@@ -516,12 +516,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $created;
 
-    public function setCreated(DateTime $created) : void
+    public function setCreated(DateTime $created): void
     {
         $this->created = $created;
     }
 
-    public function getCreated() : DateTime
+    public function getCreated(): DateTime
     {
         return $this->created;
     }
@@ -534,12 +534,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $modified;
 
-    public function setModified(?DateTime $modified) : void
+    public function setModified(?DateTime $modified): void
     {
         $this->modified = $modified;
     }
 
-    public function getModified() : ?DateTime
+    public function getModified(): ?DateTime
     {
         return $this->modified;
     }
@@ -552,12 +552,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $snapshotCompleted;
 
-    public function setSnapshotCompleted(?DateTime $snapshotCompleted) : void
+    public function setSnapshotCompleted(?DateTime $snapshotCompleted): void
     {
         $this->snapshotCompleted = $snapshotCompleted;
     }
 
-    public function getSnapshotCompleted() : ?DateTime
+    public function getSnapshotCompleted(): ?DateTime
     {
         return $this->snapshotCompleted;
     }
@@ -570,12 +570,12 @@ class OsiiImport extends AbstractEntity
      */
     protected $importCompleted;
 
-    public function setImportCompleted(?DateTime $importCompleted) : void
+    public function setImportCompleted(?DateTime $importCompleted): void
     {
         $this->importCompleted = $importCompleted;
     }
 
-    public function getImportCompleted() : ?DateTime
+    public function getImportCompleted(): ?DateTime
     {
         return $this->importCompleted;
     }
@@ -625,7 +625,7 @@ class OsiiImport extends AbstractEntity
     /**
      * @PrePersist
      */
-    public function prePersist(LifecycleEventArgs $eventArgs) : void
+    public function prePersist(LifecycleEventArgs $eventArgs): void
     {
         $this->setCreated(new DateTime('now'));
     }

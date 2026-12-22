@@ -12,7 +12,7 @@ abstract class AbstractMediaIngesterMapper implements MediaIngesterMapperInterfa
         $this->importEntity = $importEntity;
     }
 
-    public function mapForUpdate(array $localResource, array $remoteResource) : array
+    public function mapForUpdate(array $localResource, array $remoteResource): array
     {
         return $localResource;
     }

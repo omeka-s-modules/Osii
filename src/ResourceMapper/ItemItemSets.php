@@ -3,7 +3,7 @@ namespace Osii\ResourceMapper;
 
 class ItemItemSets extends AbstractResourceMapper
 {
-    public function mapResource(array $localResource, array $remoteResource) : array
+    public function mapResource(array $localResource, array $remoteResource): array
     {
         $resourceName = $this->getJob()->getResourceName($remoteResource);
         $mappings = $this->getJob()->getMappings();

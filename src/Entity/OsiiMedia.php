@@ -50,12 +50,12 @@ class OsiiMedia extends AbstractEntity
      */
     protected $import;
 
-    public function setImport(OsiiImport $import) : void
+    public function setImport(OsiiImport $import): void
     {
         $this->import = $import;
     }
 
-    public function getImport() : OsiiImport
+    public function getImport(): OsiiImport
     {
         return $this->import;
     }
@@ -71,12 +71,12 @@ class OsiiMedia extends AbstractEntity
      */
     protected $osiiItem;
 
-    public function setOsiiItem(OsiiItem $osiiItem) : void
+    public function setOsiiItem(OsiiItem $osiiItem): void
     {
         $this->osiiItem = $osiiItem;
     }
 
-    public function getOsiiItem() : OsiiItem
+    public function getOsiiItem(): OsiiItem
     {
         return $this->osiiItem;
     }
@@ -92,12 +92,12 @@ class OsiiMedia extends AbstractEntity
      */
     protected $localMedia;
 
-    public function setLocalMedia(?Media $localMedia) : void
+    public function setLocalMedia(?Media $localMedia): void
     {
         $this->localMedia = $localMedia;
     }
 
-    public function getLocalMedia() : ?Media
+    public function getLocalMedia(): ?Media
     {
         return $this->localMedia;
     }
@@ -110,12 +110,12 @@ class OsiiMedia extends AbstractEntity
      */
     protected $snapshotMedia;
 
-    public function setSnapshotMedia(?array $snapshotMedia) : void
+    public function setSnapshotMedia(?array $snapshotMedia): void
     {
         $this->snapshotMedia = $snapshotMedia;
     }
 
-    public function getSnapshotMedia() : ?array
+    public function getSnapshotMedia(): ?array
     {
         return $this->snapshotMedia;
     }
@@ -131,12 +131,12 @@ class OsiiMedia extends AbstractEntity
      */
     protected $remoteMediaId;
 
-    public function setRemoteMediaId(int $remoteMediaId) : void
+    public function setRemoteMediaId(int $remoteMediaId): void
     {
         $this->remoteMediaId = $remoteMediaId;
     }
 
-    public function getRemoteMediaId() : int
+    public function getRemoteMediaId(): int
     {
         return $this->remoteMediaId;
     }
@@ -149,12 +149,12 @@ class OsiiMedia extends AbstractEntity
      */
     protected $created;
 
-    public function setCreated(DateTime $created) : void
+    public function setCreated(DateTime $created): void
     {
         $this->created = $created;
     }
 
-    public function getCreated() : DateTime
+    public function getCreated(): DateTime
     {
         return $this->created;
     }
@@ -167,12 +167,12 @@ class OsiiMedia extends AbstractEntity
      */
     protected $modified;
 
-    public function setModified(?DateTime $modified) : void
+    public function setModified(?DateTime $modified): void
     {
         $this->modified = $modified;
     }
 
-    public function getModified() : ?DateTime
+    public function getModified(): ?DateTime
     {
         return $this->modified;
     }
@@ -180,7 +180,7 @@ class OsiiMedia extends AbstractEntity
     /**
      * @PrePersist
      */
-    public function prePersist(LifecycleEventArgs $eventArgs) : void
+    public function prePersist(LifecycleEventArgs $eventArgs): void
     {
         $this->setCreated(new DateTime('now'));
     }

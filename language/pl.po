@@ -1,0 +1,479 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Tomasz Sopylo <tomasz@sopylo.pl>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:50-0500\n"
+"PO-Revision-Date: 2021-11-24 15:32+0000\n"
+"Last-Translator: Tomasz Sopylo <tomasz@sopylo.pl>, 2026\n"
+"Language-Team: Polish (https://app.transifex.com/omeka/teams/14184/pl/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+
+#: view/osii/admin/import/browse.phtml:6
+msgid "Browse imports"
+msgstr "Przeglądaj importy"
+
+#: view/osii/admin/import/browse.phtml:6 view/osii/admin/import/form.phtml:12
+#: view/osii/admin/import/form.phtml:14 view/osii/admin/import/show.phtml:14
+msgid "Omeka S Item Importer"
+msgstr "Importer przedmiotów Omeka S"
+
+#: view/osii/admin/import/browse.phtml:9 view/osii/admin/import/form.phtml:14
+msgid "Add import"
+msgstr "Dodaj import"
+
+#: view/osii/admin/import/browse.phtml:13 view/osii/admin/import/form.phtml:30
+#: view/osii/admin/import/show.phtml:28
+msgid "Imports"
+msgstr "Importy"
+
+#: view/osii/admin/import/browse.phtml:20
+msgid "Date created"
+msgstr "Data utworzenia"
+
+#: view/osii/admin/import/browse.phtml:36
+#: view/osii/admin/import/show.phtml:346
+msgid "Root endpoint"
+msgstr "Punkt końcowy główny"
+
+#: view/osii/admin/import/browse.phtml:37
+msgid "Snapshot status"
+msgstr "Status migawki"
+
+#: view/osii/admin/import/browse.phtml:38
+msgid "Import status"
+msgstr "Status importu"
+
+#: view/osii/admin/import/browse.phtml:68
+#, php-format
+msgid "No imports found. %s"
+msgstr "Nie znaleziono importów. %s"
+
+#: view/osii/admin/import/browse.phtml:69
+msgid "Add a new import."
+msgstr "Dodaj nowy import."
+
+#: view/osii/admin/import/form.phtml:12 view/osii/admin/import/show.phtml:20
+msgid "Edit import"
+msgstr "Edytuj import"
+
+#: view/osii/admin/import/form.phtml:33 view/osii/admin/import/show.phtml:30
+msgid "Manage"
+msgstr "Zarządzaj"
+
+#: view/osii/admin/import/form.phtml:40
+msgid "Remote configuration"
+msgstr "Zdalna konfiguracja"
+
+#: view/osii/admin/import/form.phtml:47
+msgid "Local configuration"
+msgstr "Lokalna konfiguracja"
+
+#: view/osii/admin/import/form.phtml:61
+msgid "import"
+msgstr "importuj"
+
+#: view/osii/admin/import/show.phtml:14
+msgid "Manage import"
+msgstr "Zarządzaj importem"
+
+#: view/osii/admin/import/show.phtml:35
+msgid ""
+"Prepare the import below. Remember to click the Submit button to save your "
+"changes."
+msgstr ""
+"Przygotuj poniższy import. Pamiętaj, aby kliknąć przycisk Zatwierdź, aby "
+"zapisać wprowadzone zmiany."
+
+#: view/osii/admin/import/show.phtml:42
+msgid "Media ingesters"
+msgstr "Ingestory mediów"
+
+#: view/osii/admin/import/show.phtml:53
+msgid "Remote"
+msgstr "Zdalny"
+
+#: view/osii/admin/import/show.phtml:54
+msgid "Local"
+msgstr "Lokalny"
+
+#: view/osii/admin/import/show.phtml:82
+msgid "Remote data type"
+msgstr "Typ danych zdalnych"
+
+#: view/osii/admin/import/show.phtml:83 view/osii/admin/import/show.phtml:203
+msgid "Remote value count"
+msgstr "Liczba wartości zdalnych"
+
+#: view/osii/admin/import/show.phtml:84
+msgid "Local data type"
+msgstr "Typ danych lokalnych"
+
+#: view/osii/admin/import/show.phtml:117
+msgid "No data types in snapshot."
+msgstr "Brak typów danych w migawce."
+
+#: view/osii/admin/import/show.phtml:127
+msgid "Remote template"
+msgstr "Szablon zdalny"
+
+#: view/osii/admin/import/show.phtml:128 view/osii/admin/import/show.phtml:240
+msgid "Remote resource count"
+msgstr "Liczba zdalnych zasobów"
+
+#: view/osii/admin/import/show.phtml:129
+msgid "Local template"
+msgstr "Szablon lokalny"
+
+#: view/osii/admin/import/show.phtml:158
+msgid "No templates in snapshot."
+msgstr "Brak szablonów w migawce."
+
+#: view/osii/admin/import/show.phtml:168
+msgid "Remote media ingester"
+msgstr "Zdalny ingester mediów"
+
+#: view/osii/admin/import/show.phtml:169
+msgid "Remote media count"
+msgstr "Liczba mediów zdalnych"
+
+#: view/osii/admin/import/show.phtml:170
+msgid "Mapper available?"
+msgstr "Mapper dostępny?"
+
+#: view/osii/admin/import/show.phtml:185
+msgid "No media ingesters in snapshot."
+msgstr "Brak ingerentów mediów w migawce."
+
+#: view/osii/admin/import/show.phtml:195 view/osii/admin/import/show.phtml:232
+#, php-format
+msgid "Vocabulary label: %s"
+msgstr "Etykieta słownika: %s"
+
+#: view/osii/admin/import/show.phtml:196 view/osii/admin/import/show.phtml:233
+#, php-format
+msgid "Vocabulary namespace URI: %s"
+msgstr "URI przestrzeni nazw słownika: %s"
+
+#: view/osii/admin/import/show.phtml:201 view/osii/admin/import/show.phtml:238
+msgid "Remote local name"
+msgstr "Zdalna nazwa lokalna"
+
+#: view/osii/admin/import/show.phtml:202 view/osii/admin/import/show.phtml:239
+msgid "Remote label"
+msgstr "Etykieta zdalna"
+
+#: view/osii/admin/import/show.phtml:204 view/osii/admin/import/show.phtml:241
+msgid "On local install?"
+msgstr "Na lokalnej instalacji?"
+
+#: view/osii/admin/import/show.phtml:222
+msgid "No properties in snapshot."
+msgstr "Brak właściwości w migawce."
+
+#: view/osii/admin/import/show.phtml:259
+msgid "No classes in snapshot."
+msgstr "Brak klas w migawce."
+
+#: view/osii/admin/import/show.phtml:265
+msgid "Prepare import is not available now."
+msgstr "Funkcja importu przygotowania jest obecnie niedostępna."
+
+#: view/osii/admin/import/show.phtml:272
+msgid "Import actions"
+msgstr "Importuj akcje"
+
+#: view/osii/admin/import/show.phtml:274 view/osii/admin/import/show.phtml:394
+#: view/osii/admin/import/show.phtml:401
+msgid "Snapshot"
+msgstr "Migawka"
+
+#: view/osii/admin/import/show.phtml:279 view/osii/admin/import/show.phtml:312
+#, php-format
+msgid "Last completed: %s"
+msgstr "Ostatnio ukończone: %s"
+
+#: view/osii/admin/import/show.phtml:279 view/osii/admin/import/show.phtml:312
+#: view/osii/admin/import/show.phtml:351 view/osii/admin/import/show.phtml:355
+#: view/osii/admin/import/show.phtml:359 view/osii/admin/import/show.phtml:368
+msgid "[n/a]"
+msgstr "[n/a]"
+
+#: view/osii/admin/import/show.phtml:285
+msgid "Take snapshot"
+msgstr "Zrób zrzut ekranu"
+
+#: view/osii/admin/import/show.phtml:291
+msgid "Stop snapshot"
+msgstr "Zatrzymaj migawkę"
+
+#: view/osii/admin/import/show.phtml:297 view/osii/admin/import/show.phtml:330
+msgid "Refresh status"
+msgstr "Odśwież status"
+
+#: view/osii/admin/import/show.phtml:300 view/osii/admin/import/show.phtml:333
+msgid "View job"
+msgstr "Zobacz ofertę pracy"
+
+#: view/osii/admin/import/show.phtml:318
+msgid "Import snapshot"
+msgstr "Importuj migawkę"
+
+#: view/osii/admin/import/show.phtml:324
+msgid "Stop import"
+msgstr "Zatrzymaj import"
+
+#: view/osii/admin/import/show.phtml:337
+msgid "View media"
+msgstr "Zobacz media"
+
+#: view/osii/admin/import/show.phtml:338
+msgid "View item sets"
+msgstr "Wyświetl zestawy przedmiotów"
+
+#: view/osii/admin/import/show.phtml:344
+msgid "Import metadata"
+msgstr "Importuj metadane"
+
+#: view/osii/admin/import/show.phtml:354
+msgid "Key identity"
+msgstr "Klucz tożsamości"
+
+#: view/osii/admin/import/show.phtml:358
+msgid "Key credential"
+msgstr "Kluczowe poświadczenie"
+
+#: view/osii/admin/import/show.phtml:362
+msgid "Import label"
+msgstr "Importuj etykietę"
+
+#: view/osii/admin/import/show.phtml:371
+msgid "Exclude media"
+msgstr "Wyklucz media"
+
+#: view/osii/admin/import/show.phtml:372 view/osii/admin/import/show.phtml:376
+#: view/osii/admin/import/show.phtml:380 view/osii/admin/import/show.phtml:388
+msgid "[yes]"
+msgstr "[tak]"
+
+#: view/osii/admin/import/show.phtml:372 view/osii/admin/import/show.phtml:376
+#: view/osii/admin/import/show.phtml:380 view/osii/admin/import/show.phtml:384
+#: view/osii/admin/import/show.phtml:388
+msgid "[no]"
+msgstr "[nie]"
+
+#: view/osii/admin/import/show.phtml:375
+msgid "Exclude item sets"
+msgstr "Wyklucz zestawy przedmiotów"
+
+#: view/osii/admin/import/show.phtml:379
+msgid "Keep removed resources"
+msgstr "Zachowaj usunięte zasoby"
+
+#: view/osii/admin/import/show.phtml:383
+msgid "Add remote site URL"
+msgstr "Dodaj adres URL zdalnej witryny"
+
+#: view/osii/admin/import/show.phtml:387
+msgid "Add remote resource URL"
+msgstr "Dodaj zdalny adres URL zasobu"
+
+#: view/osii/admin/import/show.phtml:395
+msgid ""
+"Take a snapshot of the remote resources in their current state. This will "
+"gather the data needed to import the resources and reconcile the local "
+"installation with the remote one."
+msgstr ""
+"Zrób zrzut stanu zdalnych zasobów w ich bieżącym stanie. To zbierze dane "
+"potrzebne do importu zasobów i uzgodnienia lokalnej instalacji z zdalną."
+
+#: view/osii/admin/import/show.phtml:402
+msgid "Stop the currently running snapshot."
+msgstr "Zatrzymaj aktualnie działający zrzut."
+
+#: view/osii/admin/import/show.phtml:409
+msgid ""
+"Import the current snapshot. This will add new resources and update existing"
+" resources. Before you confirm, be sure to submit mapping changes and "
+"reconcile differences between the remote and local installations, to the "
+"extent desired."
+msgstr ""
+"Importuj bieżący zrzut. To doda nowe zasoby i zaktualizuje istniejące "
+"zasoby. Zanim potwierdzisz, upewnij się, że przesłałeś zmiany mapowania i "
+"uzgodniłeś różnice między zdalnymi a lokalnymi instalacjami, w miarę "
+"potrzeb."
+
+#: view/osii/admin/import/show.phtml:416
+msgid "Stop the currently running import."
+msgstr "Zatrzymaj obecnie trwający import."
+
+#: src/ViewHelper/Osii.php:155 src/ViewHelper/Osii.php:174
+msgid "[Not mapped]"
+msgstr "[Nieprzypisane]"
+
+#: src/Api/Representation/OsiiImportRepresentation.php:382
+msgid "Not taken"
+msgstr "Nie zajęte"
+
+#: src/Api/Representation/OsiiImportRepresentation.php:389
+msgid "Not imported"
+msgstr "Nie zaimportowano"
+
+#: src/Api/Adapter/OsiiImportAdapter.php:37
+msgid "Invalid local item set format passed in request."
+msgstr ""
+"Nieprawidłowy format lokalnego zestawu elementów przekazany w żądaniu."
+
+#: src/Api/Adapter/OsiiImportAdapter.php:91
+msgid "An import must have a label"
+msgstr "Import musi mieć etykietę"
+
+#: src/Api/Adapter/OsiiImportAdapter.php:94
+msgid "An import must have a valid root endpoint"
+msgstr "Import musi mieć ważny punkt końcowy root."
+
+#: src/Api/Adapter/OsiiImportAdapter.php:97
+#: src/Api/Adapter/OsiiImportAdapter.php:98
+msgid "An import must have valid authentication"
+msgstr "Import musi mieć ważną autoryzację."
+
+#: src/Controller/Admin/ImportController.php:47
+msgid "Import successfully added."
+msgstr "Import został pomyślnie dodany."
+
+#: src/Controller/Admin/ImportController.php:140
+msgid "Taking snapshot. This may take a while."
+msgstr "Robienie zrzutu ekranu. Może to potrwać chwilę."
+
+#: src/Controller/Admin/ImportController.php:154
+msgid "Stopping snapshot."
+msgstr "Zatrzymywanie migawki."
+
+#: src/Controller/Admin/ImportController.php:171
+msgid "Importing. This may take a while."
+msgstr "Importowanie. To może zająć chwilę."
+
+#: src/Controller/Admin/ImportController.php:185
+msgid "Stopping import."
+msgstr "Zatrzymywanie importu."
+
+#: src/Controller/Admin/ImportController.php:200
+msgid "Import successfully deleted."
+msgstr "Import został pomyślnie usunięty."
+
+#: src/Form/ImportForm.php:19
+msgid "Enter the label of this import."
+msgstr "Wprowadź etykietę tego importu."
+
+#: src/Form/ImportForm.php:30
+msgid "Enter the root endpoint of the API."
+msgstr "Wprowadź główny punkt końcowy API."
+
+#: src/Form/ImportForm.php:41
+msgid ""
+"Enter the query used to filter the items to be imported. If no query is "
+"entered, all available items will be imported."
+msgstr ""
+"Wprowadź zapytanie używane do filtrowania elementów do zaimportowania. Jeśli"
+" nie wprowadzisz zapytania, wszystkie dostępne elementy zostaną "
+"zaimportowane."
+
+#: src/Form/ImportForm.php:52
+msgid "Enter the key_identity used to authenticate the API user."
+msgstr "Wprowadź key_identity używany do uwierzytelnienia użytkownika API."
+
+#: src/Form/ImportForm.php:63
+msgid "Enter the key_credential used to authenticate the API user."
+msgstr "Wprowadź key_credential używany do uwierzytelniania użytkownika API."
+
+#: src/Form/ImportForm.php:74
+msgid "Select the item set to which imported items will be assigned."
+msgstr ""
+"Wybierz zestaw przedmiotów, do którego zostaną przypisane importowane "
+"przedmioty."
+
+#: src/Form/ImportForm.php:75
+msgid "Select an item set"
+msgstr "Wybierz zestaw przedmiotów"
+
+#: src/Form/ImportForm.php:87
+msgid ""
+"Check this if you want the import to exclude media. If not checked, media "
+"will be imported as normal. Note that, after switching this option, you must"
+" take a snapshot and then import or changes will not take effect."
+msgstr ""
+"Sprawdź to, jeśli chcesz, aby import wykluczał media. Jeśli nie zaznaczone, "
+"media zostaną zaimportowane jak zwykle. Zauważ, że po zmianie tej opcji "
+"musisz wykonać migawkę, a następnie zaimportować, w przeciwnym razie zmiany "
+"nie wejdą w życie."
+
+#: src/Form/ImportForm.php:98
+msgid ""
+"Check this if you want the import to exclude item sets. If not checked, item"
+" sets will be imported as normal. Note that, after switching this option, "
+"you must take a snapshot and then import or changes will not take effect."
+msgstr ""
+"Sprawdź to, jeśli chcesz, aby import wykluczał zestawy przedmiotów. Jeśli "
+"nie zaznaczone, zestawy przedmiotów będą importowane jak zwykle. Pamiętaj, "
+"że po zmianie tej opcji musisz wykonać zrzut ekranu, a następnie "
+"zaimportować, w przeciwnym razie zmiany nie wejdą w życie."
+
+#: src/Form/ImportForm.php:109
+msgid ""
+"Check this if, during import, you want to keep local resources that were "
+"removed from the remote snapshot. If checked, removed resources will remain "
+"locally but will no longer be managed by this import. If not checked, "
+"removed resources will be deleted locally as normal."
+msgstr ""
+"Sprawdź to, jeśli podczas importu chcesz zachować lokalne zasoby, które "
+"zostały usunięte z zdalnego migawki. Jeśli zaznaczone, usunięte zasoby "
+"pozostaną lokalnie, ale nie będą już zarządzane przez ten import. Jeśli nie "
+"zaznaczone, usunięte zasoby zostaną usunięte lokalnie jak zwykle."
+
+#: src/Form/ImportForm.php:120
+msgid ""
+"Check this if you want to add the remote resource's canonical URL to every "
+"imported resource, saved as a value using property "
+"<code>osii:source_resource</code>."
+msgstr ""
+"Sprawdź to, jeśli chcesz dodać kanoniczny URL zdalnego zasobu do każdego "
+"importowanego zasobu, zapisanego jako wartość przy użyciu właściwości "
+"<code>osii:source_resource</code>."
+
+#: src/Form/ImportForm.php:132
+msgid ""
+"Enter the URL to the site from which the imported resources are derived. If "
+"entered, this will be added to every imported resource, saved as a value "
+"using property <code>osii:source_site</code>."
+msgstr ""
+"Wprowadź adres URL strony, z której pochodzą importowane zasoby. Jeśli "
+"zostanie wprowadzony, zostanie dodany do każdego importowanego zasobu, "
+"zapisany jako wartość przy użyciu właściwości <code>osii:source_site</code>."
+
+#: src/Form/StopImportForm.php:14
+msgid "Confirm stop import snapshot"
+msgstr "Potwierdź zatrzymanie importu migawki"
+
+#: src/Form/StopSnapshotForm.php:14
+msgid "Confirm stop snapshot"
+msgstr "Potwierdź zatrzymanie migawki"
+
+#: src/Form/DoImportForm.php:14
+msgid "Confirm import snapshot"
+msgstr "Potwierdź import zrzutu."
+
+#: src/Form/DoSnapshotForm.php:14
+msgid "Confirm take snapshot"
+msgstr "Potwierdź zrobienie zrzutu ekranu"

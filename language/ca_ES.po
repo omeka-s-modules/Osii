@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2023
+# Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2025
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-18 14:21-0400\n"
+"POT-Creation-Date: 2026-12-22 13:50-0500\n"
 "PO-Revision-Date: 2021-11-24 15:32+0000\n"
-"Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2023\n"
+"Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2025\n"
 "Language-Team: Catalan (Spain) (https://app.transifex.com/omeka/teams/14184/ca_ES/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,16 +23,16 @@ msgstr ""
 
 #: view/osii/admin/import/browse.phtml:6
 msgid "Browse imports"
-msgstr ""
+msgstr "Consulta les importacions"
 
 #: view/osii/admin/import/browse.phtml:6 view/osii/admin/import/form.phtml:12
 #: view/osii/admin/import/form.phtml:14 view/osii/admin/import/show.phtml:14
 msgid "Omeka S Item Importer"
-msgstr ""
+msgstr "Omeka S Item Importer"
 
 #: view/osii/admin/import/browse.phtml:9 view/osii/admin/import/form.phtml:14
 msgid "Add import"
-msgstr ""
+msgstr "Afegeix una importació"
 
 #: view/osii/admin/import/browse.phtml:13 view/osii/admin/import/form.phtml:30
 #: view/osii/admin/import/show.phtml:28
@@ -46,28 +46,28 @@ msgstr "Data de creació"
 #: view/osii/admin/import/browse.phtml:36
 #: view/osii/admin/import/show.phtml:346
 msgid "Root endpoint"
-msgstr ""
+msgstr "Arrel de l'endpoint"
 
 #: view/osii/admin/import/browse.phtml:37
 msgid "Snapshot status"
-msgstr ""
+msgstr "Estat de la instantània"
 
 #: view/osii/admin/import/browse.phtml:38
 msgid "Import status"
-msgstr ""
+msgstr "Estat de la importació"
 
 #: view/osii/admin/import/browse.phtml:68
 #, php-format
 msgid "No imports found. %s"
-msgstr ""
+msgstr "No s'ha trobat cap importació. %s"
 
 #: view/osii/admin/import/browse.phtml:69
 msgid "Add a new import."
-msgstr ""
+msgstr "Afegeix una nova importació."
 
 #: view/osii/admin/import/form.phtml:12 view/osii/admin/import/show.phtml:20
 msgid "Edit import"
-msgstr ""
+msgstr "Edita la importació"
 
 #: view/osii/admin/import/form.phtml:33 view/osii/admin/import/show.phtml:30
 msgid "Manage"
@@ -75,7 +75,7 @@ msgstr "Gestiona"
 
 #: view/osii/admin/import/form.phtml:40
 msgid "Remote configuration"
-msgstr ""
+msgstr "Configuració en remot"
 
 #: view/osii/admin/import/form.phtml:47
 msgid "Local configuration"
@@ -87,17 +87,19 @@ msgstr "Importa"
 
 #: view/osii/admin/import/show.phtml:14
 msgid "Manage import"
-msgstr ""
+msgstr "Gestiona la importació"
 
 #: view/osii/admin/import/show.phtml:35
 msgid ""
 "Prepare the import below. Remember to click the Submit button to save your "
 "changes."
 msgstr ""
+"Prepara la importació que es mostra a continuació. No oblidis prémer el botó"
+" Enviar per desar els canvis."
 
 #: view/osii/admin/import/show.phtml:42
 msgid "Media ingesters"
-msgstr ""
+msgstr "Mòduls d'ingesta multimèdia"
 
 #: view/osii/admin/import/show.phtml:53
 msgid "Remote"
@@ -109,19 +111,19 @@ msgstr "Local"
 
 #: view/osii/admin/import/show.phtml:82
 msgid "Remote data type"
-msgstr ""
+msgstr "Tipus de dades remotes"
 
 #: view/osii/admin/import/show.phtml:83 view/osii/admin/import/show.phtml:203
 msgid "Remote value count"
-msgstr ""
+msgstr "Nombre de valors remots"
 
 #: view/osii/admin/import/show.phtml:84
 msgid "Local data type"
-msgstr ""
+msgstr "Tipus de dades locals"
 
 #: view/osii/admin/import/show.phtml:117
 msgid "No data types in snapshot."
-msgstr ""
+msgstr "No s'han trobat tipus de dades a la instantània."
 
 #: view/osii/admin/import/show.phtml:127
 msgid "Remote template"
@@ -129,7 +131,7 @@ msgstr "Plantilla remota"
 
 #: view/osii/admin/import/show.phtml:128 view/osii/admin/import/show.phtml:240
 msgid "Remote resource count"
-msgstr ""
+msgstr "Nombre de recursos remots"
 
 #: view/osii/admin/import/show.phtml:129
 msgid "Local template"
@@ -137,23 +139,23 @@ msgstr "Plantilla local"
 
 #: view/osii/admin/import/show.phtml:158
 msgid "No templates in snapshot."
-msgstr ""
+msgstr "No hi ha plantilles a la instantània."
 
 #: view/osii/admin/import/show.phtml:168
 msgid "Remote media ingester"
-msgstr ""
+msgstr "Mòdul d'ingesta multimèdia remot"
 
 #: view/osii/admin/import/show.phtml:169
 msgid "Remote media count"
-msgstr ""
+msgstr "Nombre de fitxers multimèdia remots"
 
 #: view/osii/admin/import/show.phtml:170
 msgid "Mapper available?"
-msgstr ""
+msgstr "Assignador disponible?"
 
 #: view/osii/admin/import/show.phtml:185
 msgid "No media ingesters in snapshot."
-msgstr ""
+msgstr "No s'han trobat mòduls d'ingesta multimèdia a la instantània."
 
 #: view/osii/admin/import/show.phtml:195 view/osii/admin/import/show.phtml:232
 #, php-format
@@ -167,31 +169,32 @@ msgstr "URI de l'espai de noms del vocabulari: %s"
 
 #: view/osii/admin/import/show.phtml:201 view/osii/admin/import/show.phtml:238
 msgid "Remote local name"
-msgstr ""
+msgstr "Nom local remot"
 
 #: view/osii/admin/import/show.phtml:202 view/osii/admin/import/show.phtml:239
 msgid "Remote label"
-msgstr ""
+msgstr "Etiqueta remota"
 
 #: view/osii/admin/import/show.phtml:204 view/osii/admin/import/show.phtml:241
 msgid "On local install?"
-msgstr ""
+msgstr "A la instal·lació local?"
 
 #: view/osii/admin/import/show.phtml:222
 msgid "No properties in snapshot."
-msgstr ""
+msgstr "No s'han trobat propietats a la instantània."
 
 #: view/osii/admin/import/show.phtml:259
 msgid "No classes in snapshot."
-msgstr ""
+msgstr "No s'han trobat classes a la instantània."
 
 #: view/osii/admin/import/show.phtml:265
 msgid "Prepare import is not available now."
 msgstr ""
+"La funció de preparar la importació no està disponible en aquest moment."
 
 #: view/osii/admin/import/show.phtml:272
 msgid "Import actions"
-msgstr ""
+msgstr "Operacions d'importació"
 
 #: view/osii/admin/import/show.phtml:274 view/osii/admin/import/show.phtml:394
 #: view/osii/admin/import/show.phtml:401
@@ -201,7 +204,7 @@ msgstr "Captura"
 #: view/osii/admin/import/show.phtml:279 view/osii/admin/import/show.phtml:312
 #, php-format
 msgid "Last completed: %s"
-msgstr ""
+msgstr "Darrer completat: %s"
 
 #: view/osii/admin/import/show.phtml:279 view/osii/admin/import/show.phtml:312
 #: view/osii/admin/import/show.phtml:351 view/osii/admin/import/show.phtml:355
@@ -219,15 +222,15 @@ msgstr "Atura la captura"
 
 #: view/osii/admin/import/show.phtml:297 view/osii/admin/import/show.phtml:330
 msgid "Refresh status"
-msgstr ""
+msgstr "Actualitza l'estat"
 
 #: view/osii/admin/import/show.phtml:300 view/osii/admin/import/show.phtml:333
 msgid "View job"
-msgstr ""
+msgstr "Visualitza el procés"
 
 #: view/osii/admin/import/show.phtml:318
 msgid "Import snapshot"
-msgstr ""
+msgstr "Importa una instantània"
 
 #: view/osii/admin/import/show.phtml:324
 msgid "Stop import"
@@ -235,11 +238,11 @@ msgstr "Autora la importació"
 
 #: view/osii/admin/import/show.phtml:337
 msgid "View media"
-msgstr ""
+msgstr "Veure els fitxers multimèdia"
 
 #: view/osii/admin/import/show.phtml:338
 msgid "View item sets"
-msgstr ""
+msgstr "Veure els conjunts de recursos"
 
 #: view/osii/admin/import/show.phtml:344
 msgid "Import metadata"
@@ -247,19 +250,19 @@ msgstr "Importa les metadades"
 
 #: view/osii/admin/import/show.phtml:354
 msgid "Key identity"
-msgstr ""
+msgstr "Clau d'identificació"
 
 #: view/osii/admin/import/show.phtml:358
 msgid "Key credential"
-msgstr ""
+msgstr "Clau de la credencial"
 
 #: view/osii/admin/import/show.phtml:362
 msgid "Import label"
-msgstr ""
+msgstr "Etiqueta d'importació"
 
 #: view/osii/admin/import/show.phtml:371
 msgid "Exclude media"
-msgstr ""
+msgstr "Exclou els fitxers multimèdia"
 
 #: view/osii/admin/import/show.phtml:372 view/osii/admin/import/show.phtml:376
 #: view/osii/admin/import/show.phtml:380 view/osii/admin/import/show.phtml:388
@@ -274,19 +277,19 @@ msgstr "[no]"
 
 #: view/osii/admin/import/show.phtml:375
 msgid "Exclude item sets"
-msgstr ""
+msgstr "Exclou els conjunts de recursos"
 
 #: view/osii/admin/import/show.phtml:379
 msgid "Keep removed resources"
-msgstr ""
+msgstr "Conservar els recursos eliminats"
 
 #: view/osii/admin/import/show.phtml:383
 msgid "Add remote site URL"
-msgstr ""
+msgstr "Afegeix l'URL del lloc remot"
 
 #: view/osii/admin/import/show.phtml:387
 msgid "Add remote resource URL"
-msgstr ""
+msgstr "Afegeix l'URL del recurs remot"
 
 #: view/osii/admin/import/show.phtml:395
 msgid ""
@@ -294,6 +297,9 @@ msgid ""
 "gather the data needed to import the resources and reconcile the local "
 "installation with the remote one."
 msgstr ""
+"Fes una instantània dels recursos remots en el seu estat actual. Això "
+"recollirà les dades necessàries per importar els recursos i reconciliar la "
+"instal·lació local amb la remota."
 
 #: view/osii/admin/import/show.phtml:402
 msgid "Stop the currently running snapshot."
@@ -306,121 +312,44 @@ msgid ""
 "reconcile differences between the remote and local installations, to the "
 "extent desired."
 msgstr ""
+"Importa la instantània actual. Això afegirà nous recursos i actualitzarà els"
+" recursos existents. Abans de confirmar, assegureu-vos d'enviar canvis de "
+"mapeig i de reconciliar les diferències entre les instal·lacions remotes i "
+"locals, en la mesura desitjada."
 
 #: view/osii/admin/import/show.phtml:416
 msgid "Stop the currently running import."
-msgstr ""
+msgstr "Atura la importació en marxa."
+
+#: src/ViewHelper/Osii.php:155 src/ViewHelper/Osii.php:174
+msgid "[Not mapped]"
+msgstr "[Sense mapejar]"
 
 #: src/Api/Representation/OsiiImportRepresentation.php:382
 msgid "Not taken"
-msgstr ""
+msgstr "No assignat"
 
 #: src/Api/Representation/OsiiImportRepresentation.php:389
 msgid "Not imported"
-msgstr ""
+msgstr "Sense importar"
 
 #: src/Api/Adapter/OsiiImportAdapter.php:37
 msgid "Invalid local item set format passed in request."
 msgstr ""
+"S'ha passat un format no vàlid de conjunt d'elements local a la sol·licitud."
 
 #: src/Api/Adapter/OsiiImportAdapter.php:91
 msgid "An import must have a label"
-msgstr ""
+msgstr "És necessari que una importació tingui una etiqueta."
 
 #: src/Api/Adapter/OsiiImportAdapter.php:94
 msgid "An import must have a valid root endpoint"
-msgstr ""
+msgstr "És necessari que una importació tingui un endpoint vàlid."
 
 #: src/Api/Adapter/OsiiImportAdapter.php:97
 #: src/Api/Adapter/OsiiImportAdapter.php:98
 msgid "An import must have valid authentication"
-msgstr ""
-
-#: src/ViewHelper/Osii.php:155 src/ViewHelper/Osii.php:174
-msgid "[Not mapped]"
-msgstr ""
-
-#: src/Form/DoImportForm.php:14
-msgid "Confirm import snapshot"
-msgstr ""
-
-#: src/Form/StopImportForm.php:14
-msgid "Confirm stop import snapshot"
-msgstr ""
-
-#: src/Form/DoSnapshotForm.php:14
-msgid "Confirm take snapshot"
-msgstr ""
-
-#: src/Form/StopSnapshotForm.php:14
-msgid "Confirm stop snapshot"
-msgstr ""
-
-#: src/Form/ImportForm.php:19
-msgid "Enter the label of this import."
-msgstr ""
-
-#: src/Form/ImportForm.php:30
-msgid "Enter the root endpoint of the API."
-msgstr ""
-
-#: src/Form/ImportForm.php:41
-msgid ""
-"Enter the query used to filter the items to be imported. If no query is "
-"entered, all available items will be imported."
-msgstr ""
-
-#: src/Form/ImportForm.php:52
-msgid "Enter the key_identity used to authenticate the API user."
-msgstr ""
-
-#: src/Form/ImportForm.php:63
-msgid "Enter the key_credential used to authenticate the API user."
-msgstr ""
-
-#: src/Form/ImportForm.php:74
-msgid "Select the item set to which imported items will be assigned."
-msgstr ""
-
-#: src/Form/ImportForm.php:75
-msgid "Select an item set"
-msgstr ""
-
-#: src/Form/ImportForm.php:87
-msgid ""
-"Check this if you want the import to exclude media. If not checked, media "
-"will be imported as normal. Note that, after switching this option, you must"
-" take a snapshot and then import or changes will not take effect."
-msgstr ""
-
-#: src/Form/ImportForm.php:98
-msgid ""
-"Check this if you want the import to exclude item sets. If not checked, item"
-" sets will be imported as normal. Note that, after switching this option, "
-"you must take a snapshot and then import or changes will not take effect."
-msgstr ""
-
-#: src/Form/ImportForm.php:109
-msgid ""
-"Check this if, during import, you want to keep local resources that were "
-"removed from the remote snapshot. If checked, removed resources will remain "
-"locally but will no longer be managed by this import. If not checked, "
-"removed resources will be deleted locally as normal."
-msgstr ""
-
-#: src/Form/ImportForm.php:120
-msgid ""
-"Check this if you want to add the remote resource's canonical URL to every "
-"imported resource, saved as a value using property "
-"<code>osii:source_resource</code>."
-msgstr ""
-
-#: src/Form/ImportForm.php:132
-msgid ""
-"Enter the URL to the site from which the imported resources are derived. If "
-"entered, this will be added to every imported resource, saved as a value "
-"using property <code>osii:source_site</code>."
-msgstr ""
+msgstr "És necessari que una importació disposi d'una autenticació vàlida."
 
 #: src/Controller/Admin/ImportController.php:47
 msgid "Import successfully added."
@@ -428,7 +357,7 @@ msgstr "Importació realitzada."
 
 #: src/Controller/Admin/ImportController.php:140
 msgid "Taking snapshot. This may take a while."
-msgstr ""
+msgstr "S'està fent una instantània. Això pot trigar una estona."
 
 #: src/Controller/Admin/ImportController.php:154
 msgid "Stopping snapshot."
@@ -440,8 +369,113 @@ msgstr "S'està important. Pot trigar una estona."
 
 #: src/Controller/Admin/ImportController.php:185
 msgid "Stopping import."
-msgstr ""
+msgstr "S'està aturant la importació."
 
 #: src/Controller/Admin/ImportController.php:200
 msgid "Import successfully deleted."
 msgstr "Importació suprimida."
+
+#: src/Form/ImportForm.php:19
+msgid "Enter the label of this import."
+msgstr "Introduïu l'etiqueta d'aquesta importació."
+
+#: src/Form/ImportForm.php:30
+msgid "Enter the root endpoint of the API."
+msgstr "Introduïu l'arrel de l'endpoint de l'API."
+
+#: src/Form/ImportForm.php:41
+msgid ""
+"Enter the query used to filter the items to be imported. If no query is "
+"entered, all available items will be imported."
+msgstr ""
+"Introduïu la consulta emprada per a filtrar els recursos a importar. Si no "
+"s'introdueix cap consulta, s'importaran tots els recursos disponibles."
+
+#: src/Form/ImportForm.php:52
+msgid "Enter the key_identity used to authenticate the API user."
+msgstr "Introduïu la clau key_identity per autenticar l'usuari de l'API."
+
+#: src/Form/ImportForm.php:63
+msgid "Enter the key_credential used to authenticate the API user."
+msgstr "Introduïu la clau key_credential per autenticar l'usuari de l'API."
+
+#: src/Form/ImportForm.php:74
+msgid "Select the item set to which imported items will be assigned."
+msgstr ""
+"Seleccioneu el conjunt de recursos als quals s'assignarà els recursos "
+"importats."
+
+#: src/Form/ImportForm.php:75
+msgid "Select an item set"
+msgstr "Seleccioneu un conjunt de recursos"
+
+#: src/Form/ImportForm.php:87
+msgid ""
+"Check this if you want the import to exclude media. If not checked, media "
+"will be imported as normal. Note that, after switching this option, you must"
+" take a snapshot and then import or changes will not take effect."
+msgstr ""
+"Marqueu aquesta opció si voleu que la importació exclogui el suport. Si no "
+"està marcada, el suport s'importarà amb normalitat. Tingueu en compte que, "
+"després de canviar aquesta opció, heu de fer una instantània i després "
+"importar o els canvis no tindran efecte."
+
+#: src/Form/ImportForm.php:98
+msgid ""
+"Check this if you want the import to exclude item sets. If not checked, item"
+" sets will be imported as normal. Note that, after switching this option, "
+"you must take a snapshot and then import or changes will not take effect."
+msgstr ""
+"Marqueu aquesta opció si voleu que la importació exclogui els conjunts de "
+"recursos. Si no està marcada, els conjunts de recursos s'importaran amb "
+"normalitat. Tingueu en compte que, després de canviar aquesta opció, heu de "
+"fer una instantània i després importar o els canvis no tindran efecte."
+
+#: src/Form/ImportForm.php:109
+msgid ""
+"Check this if, during import, you want to keep local resources that were "
+"removed from the remote snapshot. If checked, removed resources will remain "
+"locally but will no longer be managed by this import. If not checked, "
+"removed resources will be deleted locally as normal."
+msgstr ""
+"Marqueu aquesta opció si durant la importació voleu mantenir els recursos "
+"locals que s'han eliminat de la instantània remota. Si està marcada, els "
+"recursos suprimits romandran localment però ja no seran gestionats per "
+"aquesta importació. Si no està marcada, els recursos suprimits se suprimiran"
+" localment."
+
+#: src/Form/ImportForm.php:120
+msgid ""
+"Check this if you want to add the remote resource's canonical URL to every "
+"imported resource, saved as a value using property "
+"<code>osii:source_resource</code>."
+msgstr ""
+"Marqueu aquesta opció si voleu afegir l'URL canònic del recurs remot a cada "
+"recurs importat, desat com a valor utilitzant la propietat "
+"<code>osii:source_resource</code>."
+
+#: src/Form/ImportForm.php:132
+msgid ""
+"Enter the URL to the site from which the imported resources are derived. If "
+"entered, this will be added to every imported resource, saved as a value "
+"using property <code>osii:source_site</code>."
+msgstr ""
+"Introduïu l'URL del lloc des del qual es deriven els recursos importats. Si "
+"s'introdueix, aquest valor s'afegirà a cada recurs importat, desat com a "
+"valor utilitzant la propietat <code>osii:source_site</code>."
+
+#: src/Form/StopImportForm.php:14
+msgid "Confirm stop import snapshot"
+msgstr "Confirma l'aturada de la importació de la instantània"
+
+#: src/Form/StopSnapshotForm.php:14
+msgid "Confirm stop snapshot"
+msgstr "Confirma l'aturada de la instantània"
+
+#: src/Form/DoImportForm.php:14
+msgid "Confirm import snapshot"
+msgstr "Confirma la importació de la instantània"
+
+#: src/Form/DoSnapshotForm.php:14
+msgid "Confirm take snapshot"
+msgstr "Confirma fer una instantània"

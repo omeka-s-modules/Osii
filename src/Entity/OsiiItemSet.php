@@ -50,12 +50,12 @@ class OsiiItemSet extends AbstractEntity
      */
     protected $import;
 
-    public function setImport(OsiiImport $import) : void
+    public function setImport(OsiiImport $import): void
     {
         $this->import = $import;
     }
 
-    public function getImport() : OsiiImport
+    public function getImport(): OsiiImport
     {
         return $this->import;
     }
@@ -71,12 +71,12 @@ class OsiiItemSet extends AbstractEntity
      */
     protected $localItemSet;
 
-    public function setLocalItemSet(?ItemSet $localItemSet) : void
+    public function setLocalItemSet(?ItemSet $localItemSet): void
     {
         $this->localItemSet = $localItemSet;
     }
 
-    public function getLocalItemSet() : ?ItemSet
+    public function getLocalItemSet(): ?ItemSet
     {
         return $this->localItemSet;
     }
@@ -89,12 +89,12 @@ class OsiiItemSet extends AbstractEntity
      */
     protected $snapshotItemSet;
 
-    public function setSnapshotItemSet(?array $snapshotItemSet) : void
+    public function setSnapshotItemSet(?array $snapshotItemSet): void
     {
         $this->snapshotItemSet = $snapshotItemSet;
     }
 
-    public function getSnapshotItemSet() : ?array
+    public function getSnapshotItemSet(): ?array
     {
         return $this->snapshotItemSet;
     }
@@ -110,12 +110,12 @@ class OsiiItemSet extends AbstractEntity
      */
     protected $remoteItemSetId;
 
-    public function setRemoteItemSetId(int $remoteItemSetId) : void
+    public function setRemoteItemSetId(int $remoteItemSetId): void
     {
         $this->remoteItemSetId = $remoteItemSetId;
     }
 
-    public function getRemoteItemSetId() : int
+    public function getRemoteItemSetId(): int
     {
         return $this->remoteItemSetId;
     }
@@ -128,12 +128,12 @@ class OsiiItemSet extends AbstractEntity
      */
     protected $created;
 
-    public function setCreated(DateTime $created) : void
+    public function setCreated(DateTime $created): void
     {
         $this->created = $created;
     }
 
-    public function getCreated() : DateTime
+    public function getCreated(): DateTime
     {
         return $this->created;
     }
@@ -146,12 +146,12 @@ class OsiiItemSet extends AbstractEntity
      */
     protected $modified;
 
-    public function setModified(?DateTime $modified) : void
+    public function setModified(?DateTime $modified): void
     {
         $this->modified = $modified;
     }
 
-    public function getModified() : ?DateTime
+    public function getModified(): ?DateTime
     {
         return $this->modified;
     }
@@ -159,7 +159,7 @@ class OsiiItemSet extends AbstractEntity
     /**
      * @PrePersist
      */
-    public function prePersist(LifecycleEventArgs $eventArgs) : void
+    public function prePersist(LifecycleEventArgs $eventArgs): void
     {
         $this->setCreated(new DateTime('now'));
     }

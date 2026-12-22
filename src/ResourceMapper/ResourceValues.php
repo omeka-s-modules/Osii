@@ -3,7 +3,7 @@ namespace Osii\ResourceMapper;
 
 class ResourceValues extends AbstractResourceMapper
 {
-    public function mapResource(array $localResource, array $remoteResource) : array
+    public function mapResource(array $localResource, array $remoteResource): array
     {
         // Map resource values.
         $mappings = $this->getJob()->getMappings();

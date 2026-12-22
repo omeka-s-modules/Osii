@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Giorgio Comai <g@giorgiocomai.eu>, 2022
+# Giorgio Comai <g@giorgiocomai.eu>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-18 14:21-0400\n"
+"POT-Creation-Date: 2026-12-22 13:50-0500\n"
 "PO-Revision-Date: 2021-11-24 15:32+0000\n"
-"Last-Translator: Giorgio Comai <g@giorgiocomai.eu>, 2022\n"
+"Last-Translator: Giorgio Comai <g@giorgiocomai.eu>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/omeka/teams/14184/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -94,6 +94,8 @@ msgid ""
 "Prepare the import below. Remember to click the Submit button to save your "
 "changes."
 msgstr ""
+"Prepara l'importazione qui sotto. Ricorda di cliccare sul bottone Invia per "
+"salvare le tue modifiche."
 
 #: view/osii/admin/import/show.phtml:42
 msgid "Media ingesters"
@@ -163,7 +165,7 @@ msgstr "Etichetta del vocabolario: %s"
 #: view/osii/admin/import/show.phtml:196 view/osii/admin/import/show.phtml:233
 #, php-format
 msgid "Vocabulary namespace URI: %s"
-msgstr ""
+msgstr "Namespace URI del vocabolario: %s"
 
 #: view/osii/admin/import/show.phtml:201 view/osii/admin/import/show.phtml:238
 msgid "Remote local name"
@@ -171,7 +173,7 @@ msgstr "Nome locale del remoto"
 
 #: view/osii/admin/import/show.phtml:202 view/osii/admin/import/show.phtml:239
 msgid "Remote label"
-msgstr "Etichetta del remoto"
+msgstr "Etichetta remota"
 
 #: view/osii/admin/import/show.phtml:204 view/osii/admin/import/show.phtml:241
 msgid "On local install?"
@@ -197,97 +199,97 @@ msgstr "Azioni di importazione"
 #: view/osii/admin/import/show.phtml:274 view/osii/admin/import/show.phtml:394
 #: view/osii/admin/import/show.phtml:401
 msgid "Snapshot"
-msgstr ""
+msgstr "Snapshot"
 
 #: view/osii/admin/import/show.phtml:279 view/osii/admin/import/show.phtml:312
 #, php-format
 msgid "Last completed: %s"
-msgstr ""
+msgstr "Completato per l'ultima volta: %s"
 
 #: view/osii/admin/import/show.phtml:279 view/osii/admin/import/show.phtml:312
 #: view/osii/admin/import/show.phtml:351 view/osii/admin/import/show.phtml:355
 #: view/osii/admin/import/show.phtml:359 view/osii/admin/import/show.phtml:368
 msgid "[n/a]"
-msgstr ""
+msgstr "[non disponibile]"
 
 #: view/osii/admin/import/show.phtml:285
 msgid "Take snapshot"
-msgstr ""
+msgstr "Crea uno snapshot"
 
 #: view/osii/admin/import/show.phtml:291
 msgid "Stop snapshot"
-msgstr ""
+msgstr "Ferma lo snapshot"
 
 #: view/osii/admin/import/show.phtml:297 view/osii/admin/import/show.phtml:330
 msgid "Refresh status"
-msgstr ""
+msgstr "Aggiorna lo status"
 
 #: view/osii/admin/import/show.phtml:300 view/osii/admin/import/show.phtml:333
 msgid "View job"
-msgstr ""
+msgstr "Visualizza operazione"
 
 #: view/osii/admin/import/show.phtml:318
 msgid "Import snapshot"
-msgstr ""
+msgstr "Importa snapshot"
 
 #: view/osii/admin/import/show.phtml:324
 msgid "Stop import"
-msgstr ""
+msgstr "Ferma l'importazione"
 
 #: view/osii/admin/import/show.phtml:337
 msgid "View media"
-msgstr ""
+msgstr "Visualizza media"
 
 #: view/osii/admin/import/show.phtml:338
 msgid "View item sets"
-msgstr ""
+msgstr "Visualizza collezione"
 
 #: view/osii/admin/import/show.phtml:344
 msgid "Import metadata"
-msgstr ""
+msgstr "Importa metadata"
 
 #: view/osii/admin/import/show.phtml:354
 msgid "Key identity"
-msgstr ""
+msgstr "Identità chiave"
 
 #: view/osii/admin/import/show.phtml:358
 msgid "Key credential"
-msgstr ""
+msgstr "Credenziali chiave"
 
 #: view/osii/admin/import/show.phtml:362
 msgid "Import label"
-msgstr ""
+msgstr "Etichetta dell'importazione"
 
 #: view/osii/admin/import/show.phtml:371
 msgid "Exclude media"
-msgstr ""
+msgstr "Escludi media"
 
 #: view/osii/admin/import/show.phtml:372 view/osii/admin/import/show.phtml:376
 #: view/osii/admin/import/show.phtml:380 view/osii/admin/import/show.phtml:388
 msgid "[yes]"
-msgstr ""
+msgstr "[sì]"
 
 #: view/osii/admin/import/show.phtml:372 view/osii/admin/import/show.phtml:376
 #: view/osii/admin/import/show.phtml:380 view/osii/admin/import/show.phtml:384
 #: view/osii/admin/import/show.phtml:388
 msgid "[no]"
-msgstr ""
+msgstr "[no]"
 
 #: view/osii/admin/import/show.phtml:375
 msgid "Exclude item sets"
-msgstr ""
+msgstr "Escludi collezioni"
 
 #: view/osii/admin/import/show.phtml:379
 msgid "Keep removed resources"
-msgstr ""
+msgstr "Mantieni le risorse eliminate"
 
 #: view/osii/admin/import/show.phtml:383
 msgid "Add remote site URL"
-msgstr ""
+msgstr "Aggiungi URL del sito remoto"
 
 #: view/osii/admin/import/show.phtml:387
 msgid "Add remote resource URL"
-msgstr ""
+msgstr "Aggiungi URL della risorsa remota"
 
 #: view/osii/admin/import/show.phtml:395
 msgid ""
@@ -295,10 +297,13 @@ msgid ""
 "gather the data needed to import the resources and reconcile the local "
 "installation with the remote one."
 msgstr ""
+"Crea uno snapshot delle risorse remote al loro stato attuale. Questa "
+"operazione raccoglierà i dati necessari per importare le risorse e allineare"
+" l'installazione locale con quella remota."
 
 #: view/osii/admin/import/show.phtml:402
 msgid "Stop the currently running snapshot."
-msgstr ""
+msgstr "Ferma lo snapshot in corso."
 
 #: view/osii/admin/import/show.phtml:409
 msgid ""
@@ -307,63 +312,76 @@ msgid ""
 "reconcile differences between the remote and local installations, to the "
 "extent desired."
 msgstr ""
+"Importa lo snapshot attuale. Questa operazione creerà nuove risorse e "
+"aggiungerà quelle esistenti corrispondenti. Prima di confermare, assicurati "
+"di confermare le modifiche alla mappatura tra proprietà e di allineare le "
+"differenze tra installazione remota e locale nella misura in cui si ritiene "
+"opportuno."
 
 #: view/osii/admin/import/show.phtml:416
 msgid "Stop the currently running import."
-msgstr ""
+msgstr "Ferma l'operazione di importazione in corso."
+
+#: src/ViewHelper/Osii.php:155 src/ViewHelper/Osii.php:174
+msgid "[Not mapped]"
+msgstr "[non mappato]"
 
 #: src/Api/Representation/OsiiImportRepresentation.php:382
 msgid "Not taken"
-msgstr ""
+msgstr "Non fatto"
 
 #: src/Api/Representation/OsiiImportRepresentation.php:389
 msgid "Not imported"
-msgstr ""
+msgstr "Non importato"
 
 #: src/Api/Adapter/OsiiImportAdapter.php:37
 msgid "Invalid local item set format passed in request."
-msgstr ""
+msgstr "Formato di collezione locale invalido."
 
 #: src/Api/Adapter/OsiiImportAdapter.php:91
 msgid "An import must have a label"
-msgstr ""
+msgstr "Un'importazione deve avere un'etichetta."
 
 #: src/Api/Adapter/OsiiImportAdapter.php:94
 msgid "An import must have a valid root endpoint"
-msgstr ""
+msgstr "Un'importazione deve avere un endpoint di base valido."
 
 #: src/Api/Adapter/OsiiImportAdapter.php:97
 #: src/Api/Adapter/OsiiImportAdapter.php:98
 msgid "An import must have valid authentication"
+msgstr "Un'importazione deve avere un'autentificazione valida."
+
+#: src/Controller/Admin/ImportController.php:47
+msgid "Import successfully added."
 msgstr ""
 
-#: src/ViewHelper/Osii.php:155 src/ViewHelper/Osii.php:174
-msgid "[Not mapped]"
+#: src/Controller/Admin/ImportController.php:140
+msgid "Taking snapshot. This may take a while."
 msgstr ""
 
-#: src/Form/DoImportForm.php:14
-msgid "Confirm import snapshot"
-msgstr ""
+#: src/Controller/Admin/ImportController.php:154
+msgid "Stopping snapshot."
+msgstr "Interruzione dello snapshot in corso."
 
-#: src/Form/StopImportForm.php:14
-msgid "Confirm stop import snapshot"
-msgstr ""
+#: src/Controller/Admin/ImportController.php:171
+msgid "Importing. This may take a while."
+msgstr "Importazione in corso. Potrebbe volerci del tempo."
 
-#: src/Form/DoSnapshotForm.php:14
-msgid "Confirm take snapshot"
-msgstr ""
+#: src/Controller/Admin/ImportController.php:185
+msgid "Stopping import."
+msgstr "Interruzione dell'importazione in corso."
 
-#: src/Form/StopSnapshotForm.php:14
-msgid "Confirm stop snapshot"
-msgstr ""
+#: src/Controller/Admin/ImportController.php:200
+msgid "Import successfully deleted."
+msgstr "Importazione eliminata con successo."
 
 #: src/Form/ImportForm.php:19
 msgid "Enter the label of this import."
-msgstr ""
+msgstr "Inserisci l'etichetta per questa importazione."
 
 #: src/Form/ImportForm.php:30
 msgid "Enter the root endpoint of the API."
-msgstr ""
+msgstr "Inserisci l'endpoint radice delle API."
 
 #: src/Form/ImportForm.php:41
 msgid ""
@@ -373,19 +391,20 @@ msgstr ""
 
 #: src/Form/ImportForm.php:52
 msgid "Enter the key_identity used to authenticate the API user."
-msgstr ""
+msgstr "Inserisci la key_identity utilizzata per autenticare l'utente API."
 
 #: src/Form/ImportForm.php:63
 msgid "Enter the key_credential used to authenticate the API user."
-msgstr ""
+msgstr "Inserisci la key_credential utilizzata per autenticare l'utente API."
 
 #: src/Form/ImportForm.php:74
 msgid "Select the item set to which imported items will be assigned."
 msgstr ""
+"Seleziona la collezione a cui verranno assegnati i contenuti importati."
 
 #: src/Form/ImportForm.php:75
 msgid "Select an item set"
-msgstr ""
+msgstr "Seleziona una collezione"
 
 #: src/Form/ImportForm.php:87
 msgid ""
@@ -393,6 +412,10 @@ msgid ""
 "will be imported as normal. Note that, after switching this option, you must"
 " take a snapshot and then import or changes will not take effect."
 msgstr ""
+"Seleziona questa opzione se vuoi che l'esportazione escluda i media. Se non "
+"selezionata, i media saranno importati normalmente. Nota che, dopo aver "
+"modificato questa opzione, dovrai effettuare un nuovo snapshot e poi "
+"l'importazione, altrimenti queste modifiche non avranno effetto."
 
 #: src/Form/ImportForm.php:98
 msgid ""
@@ -423,26 +446,18 @@ msgid ""
 "using property <code>osii:source_site</code>."
 msgstr ""
 
-#: src/Controller/Admin/ImportController.php:47
-msgid "Import successfully added."
-msgstr ""
+#: src/Form/StopImportForm.php:14
+msgid "Confirm stop import snapshot"
+msgstr "Conferma l'interruzione dell'importazione dello snapshot"
 
-#: src/Controller/Admin/ImportController.php:140
-msgid "Taking snapshot. This may take a while."
-msgstr ""
+#: src/Form/StopSnapshotForm.php:14
+msgid "Confirm stop snapshot"
+msgstr "Conferma l'interruzione dello snapshot"
 
-#: src/Controller/Admin/ImportController.php:154
-msgid "Stopping snapshot."
-msgstr ""
+#: src/Form/DoImportForm.php:14
+msgid "Confirm import snapshot"
+msgstr "Conferma l'importazione dello snapshot"
 
-#: src/Controller/Admin/ImportController.php:171
-msgid "Importing. This may take a while."
-msgstr ""
-
-#: src/Controller/Admin/ImportController.php:185
-msgid "Stopping import."
-msgstr ""
-
-#: src/Controller/Admin/ImportController.php:200
-msgid "Import successfully deleted."
-msgstr ""
+#: src/Form/DoSnapshotForm.php:14
+msgid "Confirm take snapshot"
+msgstr "Conferma di effettuare lo snapshot"

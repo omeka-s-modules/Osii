@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Alfonso Montejo <almontejor@gmail.com>, 2021
+# 2b019265641dfb6bf87696b9851ef6cd_2798cfc <e6832017c56bb8e26082a549400c6ce9_896430>, 2021
 # Darío Hereñú, 2022
 # 
 #, fuzzy
@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-18 14:21-0400\n"
+"POT-Creation-Date: 2026-12-22 13:50-0500\n"
 "PO-Revision-Date: 2021-11-24 15:32+0000\n"
 "Last-Translator: Darío Hereñú, 2022\n"
 "Language-Team: Spanish (https://app.transifex.com/omeka/teams/14184/es/)\n"
@@ -312,6 +312,10 @@ msgstr ""
 msgid "Stop the currently running import."
 msgstr ""
 
+#: src/ViewHelper/Osii.php:155 src/ViewHelper/Osii.php:174
+msgid "[Not mapped]"
+msgstr ""
+
 #: src/Api/Representation/OsiiImportRepresentation.php:382
 msgid "Not taken"
 msgstr "No tomado"
@@ -337,24 +341,28 @@ msgstr ""
 msgid "An import must have valid authentication"
 msgstr ""
 
-#: src/ViewHelper/Osii.php:155 src/ViewHelper/Osii.php:174
-msgid "[Not mapped]"
+#: src/Controller/Admin/ImportController.php:47
+msgid "Import successfully added."
 msgstr ""
 
-#: src/Form/DoImportForm.php:14
-msgid "Confirm import snapshot"
+#: src/Controller/Admin/ImportController.php:140
+msgid "Taking snapshot. This may take a while."
 msgstr ""
 
-#: src/Form/StopImportForm.php:14
-msgid "Confirm stop import snapshot"
+#: src/Controller/Admin/ImportController.php:154
+msgid "Stopping snapshot."
 msgstr ""
 
-#: src/Form/DoSnapshotForm.php:14
-msgid "Confirm take snapshot"
+#: src/Controller/Admin/ImportController.php:171
+msgid "Importing. This may take a while."
 msgstr ""
 
-#: src/Form/StopSnapshotForm.php:14
-msgid "Confirm stop snapshot"
+#: src/Controller/Admin/ImportController.php:185
+msgid "Stopping import."
+msgstr ""
+
+#: src/Controller/Admin/ImportController.php:200
+msgid "Import successfully deleted."
 msgstr ""
 
 #: src/Form/ImportForm.php:19
@@ -423,26 +431,18 @@ msgid ""
 "using property <code>osii:source_site</code>."
 msgstr ""
 
-#: src/Controller/Admin/ImportController.php:47
-msgid "Import successfully added."
+#: src/Form/StopImportForm.php:14
+msgid "Confirm stop import snapshot"
 msgstr ""
 
-#: src/Controller/Admin/ImportController.php:140
-msgid "Taking snapshot. This may take a while."
+#: src/Form/StopSnapshotForm.php:14
+msgid "Confirm stop snapshot"
 msgstr ""
 
-#: src/Controller/Admin/ImportController.php:154
-msgid "Stopping snapshot."
+#: src/Form/DoImportForm.php:14
+msgid "Confirm import snapshot"
 msgstr ""
 
-#: src/Controller/Admin/ImportController.php:171
-msgid "Importing. This may take a while."
-msgstr ""
-
-#: src/Controller/Admin/ImportController.php:185
-msgid "Stopping import."
-msgstr ""
-
-#: src/Controller/Admin/ImportController.php:200
-msgid "Import successfully deleted."
+#: src/Form/DoSnapshotForm.php:14
+msgid "Confirm take snapshot"
 msgstr ""

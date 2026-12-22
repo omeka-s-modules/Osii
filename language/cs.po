@@ -1,0 +1,474 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Martin Slavík <martin.d.slavik@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:50-0500\n"
+"PO-Revision-Date: 2021-11-24 15:32+0000\n"
+"Last-Translator: Martin Slavík <martin.d.slavik@gmail.com>, 2026\n"
+"Language-Team: Czech (https://app.transifex.com/omeka/teams/14184/cs/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
+
+#: view/osii/admin/import/browse.phtml:6
+msgid "Browse imports"
+msgstr "Procházet importy"
+
+#: view/osii/admin/import/browse.phtml:6 view/osii/admin/import/form.phtml:12
+#: view/osii/admin/import/form.phtml:14 view/osii/admin/import/show.phtml:14
+msgid "Omeka S Item Importer"
+msgstr "Omeka S Item Importer"
+
+#: view/osii/admin/import/browse.phtml:9 view/osii/admin/import/form.phtml:14
+msgid "Add import"
+msgstr "Přidat import"
+
+#: view/osii/admin/import/browse.phtml:13 view/osii/admin/import/form.phtml:30
+#: view/osii/admin/import/show.phtml:28
+msgid "Imports"
+msgstr "Importy"
+
+#: view/osii/admin/import/browse.phtml:20
+msgid "Date created"
+msgstr "Datum vytvoření"
+
+#: view/osii/admin/import/browse.phtml:36
+#: view/osii/admin/import/show.phtml:346
+msgid "Root endpoint"
+msgstr "Kořenový koncový bod"
+
+#: view/osii/admin/import/browse.phtml:37
+msgid "Snapshot status"
+msgstr "Stav snímku"
+
+#: view/osii/admin/import/browse.phtml:38
+msgid "Import status"
+msgstr "Stav importu"
+
+#: view/osii/admin/import/browse.phtml:68
+#, php-format
+msgid "No imports found. %s"
+msgstr "Nebyly nalezeny žádné importy. %s"
+
+#: view/osii/admin/import/browse.phtml:69
+msgid "Add a new import."
+msgstr "Přidejte nový import."
+
+#: view/osii/admin/import/form.phtml:12 view/osii/admin/import/show.phtml:20
+msgid "Edit import"
+msgstr "Upravit import"
+
+#: view/osii/admin/import/form.phtml:33 view/osii/admin/import/show.phtml:30
+msgid "Manage"
+msgstr "Správa"
+
+#: view/osii/admin/import/form.phtml:40
+msgid "Remote configuration"
+msgstr "Vzdálené nastavení"
+
+#: view/osii/admin/import/form.phtml:47
+msgid "Local configuration"
+msgstr "Lokální nastavení"
+
+#: view/osii/admin/import/form.phtml:61
+msgid "import"
+msgstr "import"
+
+#: view/osii/admin/import/show.phtml:14
+msgid "Manage import"
+msgstr "Spravovat import"
+
+#: view/osii/admin/import/show.phtml:35
+msgid ""
+"Prepare the import below. Remember to click the Submit button to save your "
+"changes."
+msgstr ""
+"Níže připravte import. Nezapomeňte kliknout na tlačítko Odeslat, aby se "
+"změny uložily."
+
+#: view/osii/admin/import/show.phtml:42
+msgid "Media ingesters"
+msgstr "Ingestery médií"
+
+#: view/osii/admin/import/show.phtml:53
+msgid "Remote"
+msgstr "Vzdálené"
+
+#: view/osii/admin/import/show.phtml:54
+msgid "Local"
+msgstr "Lokální"
+
+#: view/osii/admin/import/show.phtml:82
+msgid "Remote data type"
+msgstr "Vzdálený datový typ"
+
+#: view/osii/admin/import/show.phtml:83 view/osii/admin/import/show.phtml:203
+msgid "Remote value count"
+msgstr "Počet vzdálených hodnot"
+
+#: view/osii/admin/import/show.phtml:84
+msgid "Local data type"
+msgstr "Lokální datový typ"
+
+#: view/osii/admin/import/show.phtml:117
+msgid "No data types in snapshot."
+msgstr "Ve snímku nejsou žádné datové typy."
+
+#: view/osii/admin/import/show.phtml:127
+msgid "Remote template"
+msgstr "Vzdálená šablona"
+
+#: view/osii/admin/import/show.phtml:128 view/osii/admin/import/show.phtml:240
+msgid "Remote resource count"
+msgstr "Počet vzdálených zdrojů"
+
+#: view/osii/admin/import/show.phtml:129
+msgid "Local template"
+msgstr "Lokální šablona"
+
+#: view/osii/admin/import/show.phtml:158
+msgid "No templates in snapshot."
+msgstr "Ve snímku nejsou žádné šablony."
+
+#: view/osii/admin/import/show.phtml:168
+msgid "Remote media ingester"
+msgstr "Vzdálený ingester médií"
+
+#: view/osii/admin/import/show.phtml:169
+msgid "Remote media count"
+msgstr "Počet vzdálených médií"
+
+#: view/osii/admin/import/show.phtml:170
+msgid "Mapper available?"
+msgstr "Je k dispozici mapovač?"
+
+#: view/osii/admin/import/show.phtml:185
+msgid "No media ingesters in snapshot."
+msgstr "Ve snímku nejsou žádné ingestery médií."
+
+#: view/osii/admin/import/show.phtml:195 view/osii/admin/import/show.phtml:232
+#, php-format
+msgid "Vocabulary label: %s"
+msgstr "Popisek slovníku: %s"
+
+#: view/osii/admin/import/show.phtml:196 view/osii/admin/import/show.phtml:233
+#, php-format
+msgid "Vocabulary namespace URI: %s"
+msgstr "URI jmenného prostoru slovníku: %s"
+
+#: view/osii/admin/import/show.phtml:201 view/osii/admin/import/show.phtml:238
+msgid "Remote local name"
+msgstr "Vzdálený lokální název"
+
+#: view/osii/admin/import/show.phtml:202 view/osii/admin/import/show.phtml:239
+msgid "Remote label"
+msgstr "Vzdálený popisek"
+
+#: view/osii/admin/import/show.phtml:204 view/osii/admin/import/show.phtml:241
+msgid "On local install?"
+msgstr "V lokální instalaci?"
+
+#: view/osii/admin/import/show.phtml:222
+msgid "No properties in snapshot."
+msgstr "Ve snímku nejsou žádné vlastnosti."
+
+#: view/osii/admin/import/show.phtml:259
+msgid "No classes in snapshot."
+msgstr "Ve snímku nejsou žádné třídy."
+
+#: view/osii/admin/import/show.phtml:265
+msgid "Prepare import is not available now."
+msgstr "Příprava importu nyní není k dispozici."
+
+#: view/osii/admin/import/show.phtml:272
+msgid "Import actions"
+msgstr "Akce importu"
+
+#: view/osii/admin/import/show.phtml:274 view/osii/admin/import/show.phtml:394
+#: view/osii/admin/import/show.phtml:401
+msgid "Snapshot"
+msgstr "Snímek"
+
+#: view/osii/admin/import/show.phtml:279 view/osii/admin/import/show.phtml:312
+#, php-format
+msgid "Last completed: %s"
+msgstr "Naposledy dokončeno: %s"
+
+#: view/osii/admin/import/show.phtml:279 view/osii/admin/import/show.phtml:312
+#: view/osii/admin/import/show.phtml:351 view/osii/admin/import/show.phtml:355
+#: view/osii/admin/import/show.phtml:359 view/osii/admin/import/show.phtml:368
+msgid "[n/a]"
+msgstr "[neuvedeno]"
+
+#: view/osii/admin/import/show.phtml:285
+msgid "Take snapshot"
+msgstr "Pořídit snímek"
+
+#: view/osii/admin/import/show.phtml:291
+msgid "Stop snapshot"
+msgstr "Zastavit snímek"
+
+#: view/osii/admin/import/show.phtml:297 view/osii/admin/import/show.phtml:330
+msgid "Refresh status"
+msgstr "Obnovit stav"
+
+#: view/osii/admin/import/show.phtml:300 view/osii/admin/import/show.phtml:333
+msgid "View job"
+msgstr "Zobrazit úlohu"
+
+#: view/osii/admin/import/show.phtml:318
+msgid "Import snapshot"
+msgstr "Importovat snímek"
+
+#: view/osii/admin/import/show.phtml:324
+msgid "Stop import"
+msgstr "Zastavit import"
+
+#: view/osii/admin/import/show.phtml:337
+msgid "View media"
+msgstr "Zobrazit média"
+
+#: view/osii/admin/import/show.phtml:338
+msgid "View item sets"
+msgstr "Zobrazit sady položek"
+
+#: view/osii/admin/import/show.phtml:344
+msgid "Import metadata"
+msgstr "Metadata importu"
+
+#: view/osii/admin/import/show.phtml:354
+msgid "Key identity"
+msgstr "Identita klíče"
+
+#: view/osii/admin/import/show.phtml:358
+msgid "Key credential"
+msgstr "Pověření klíče"
+
+#: view/osii/admin/import/show.phtml:362
+msgid "Import label"
+msgstr "Popisek importu"
+
+#: view/osii/admin/import/show.phtml:371
+msgid "Exclude media"
+msgstr "Vyloučit média"
+
+#: view/osii/admin/import/show.phtml:372 view/osii/admin/import/show.phtml:376
+#: view/osii/admin/import/show.phtml:380 view/osii/admin/import/show.phtml:388
+msgid "[yes]"
+msgstr "[ano]"
+
+#: view/osii/admin/import/show.phtml:372 view/osii/admin/import/show.phtml:376
+#: view/osii/admin/import/show.phtml:380 view/osii/admin/import/show.phtml:384
+#: view/osii/admin/import/show.phtml:388
+msgid "[no]"
+msgstr "[ne]"
+
+#: view/osii/admin/import/show.phtml:375
+msgid "Exclude item sets"
+msgstr "Vyloučit sady položek"
+
+#: view/osii/admin/import/show.phtml:379
+msgid "Keep removed resources"
+msgstr "Ponechat odebrané zdroje"
+
+#: view/osii/admin/import/show.phtml:383
+msgid "Add remote site URL"
+msgstr "Přidat URL vzdáleného webu"
+
+#: view/osii/admin/import/show.phtml:387
+msgid "Add remote resource URL"
+msgstr "Přidat URL vzdáleného zdroje"
+
+#: view/osii/admin/import/show.phtml:395
+msgid ""
+"Take a snapshot of the remote resources in their current state. This will "
+"gather the data needed to import the resources and reconcile the local "
+"installation with the remote one."
+msgstr ""
+"Pořídí snímek vzdálených zdrojů v jejich aktuálním stavu. Shromáždí se tak "
+"data potřebná k importu zdrojů a sladění lokální instalace se vzdálenou."
+
+#: view/osii/admin/import/show.phtml:402
+msgid "Stop the currently running snapshot."
+msgstr "Zastaví aktuálně probíhající pořizování snímku."
+
+#: view/osii/admin/import/show.phtml:409
+msgid ""
+"Import the current snapshot. This will add new resources and update existing"
+" resources. Before you confirm, be sure to submit mapping changes and "
+"reconcile differences between the remote and local installations, to the "
+"extent desired."
+msgstr ""
+"Importuje aktuální snímek. Tím se přidají nové zdroje a aktualizují "
+"stávající. Před potvrzením nezapomeňte odeslat změny mapování a sladit "
+"rozdíly mezi vzdálenou a lokální instalací v požadovaném rozsahu."
+
+#: view/osii/admin/import/show.phtml:416
+msgid "Stop the currently running import."
+msgstr "Zastaví aktuálně probíhající import."
+
+#: src/ViewHelper/Osii.php:155 src/ViewHelper/Osii.php:174
+msgid "[Not mapped]"
+msgstr "[Nenamapováno]"
+
+#: src/Api/Representation/OsiiImportRepresentation.php:382
+msgid "Not taken"
+msgstr "Nepořízeno"
+
+#: src/Api/Representation/OsiiImportRepresentation.php:389
+msgid "Not imported"
+msgstr "Neimportováno"
+
+#: src/Api/Adapter/OsiiImportAdapter.php:37
+msgid "Invalid local item set format passed in request."
+msgstr "V požadavku byl předán neplatný formát lokální sady položek."
+
+#: src/Api/Adapter/OsiiImportAdapter.php:91
+msgid "An import must have a label"
+msgstr "Import musí mít popisek"
+
+#: src/Api/Adapter/OsiiImportAdapter.php:94
+msgid "An import must have a valid root endpoint"
+msgstr "Import musí mít platný kořenový koncový bod"
+
+#: src/Api/Adapter/OsiiImportAdapter.php:97
+#: src/Api/Adapter/OsiiImportAdapter.php:98
+msgid "An import must have valid authentication"
+msgstr "Import musí mít platné ověření"
+
+#: src/Controller/Admin/ImportController.php:47
+msgid "Import successfully added."
+msgstr "Import byl úspěšně přidán."
+
+#: src/Controller/Admin/ImportController.php:140
+msgid "Taking snapshot. This may take a while."
+msgstr "Probíhá pořizování snímku. To může chvíli trvat."
+
+#: src/Controller/Admin/ImportController.php:154
+msgid "Stopping snapshot."
+msgstr "Probíhá zastavování snímku."
+
+#: src/Controller/Admin/ImportController.php:171
+msgid "Importing. This may take a while."
+msgstr "Probíhá import. To může chvíli trvat."
+
+#: src/Controller/Admin/ImportController.php:185
+msgid "Stopping import."
+msgstr "Probíhá zastavování importu."
+
+#: src/Controller/Admin/ImportController.php:200
+msgid "Import successfully deleted."
+msgstr "Import byl úspěšně smazán."
+
+#: src/Form/ImportForm.php:19
+msgid "Enter the label of this import."
+msgstr "Zadejte popisek tohoto importu."
+
+#: src/Form/ImportForm.php:30
+msgid "Enter the root endpoint of the API."
+msgstr "Zadejte kořenový koncový bod rozhraní API."
+
+#: src/Form/ImportForm.php:41
+msgid ""
+"Enter the query used to filter the items to be imported. If no query is "
+"entered, all available items will be imported."
+msgstr ""
+"Zadejte dotaz pro filtrování položek, které mají být importovány. Pokud "
+"žádný dotaz nezadáte, budou importovány všechny dostupné položky."
+
+#: src/Form/ImportForm.php:52
+msgid "Enter the key_identity used to authenticate the API user."
+msgstr "Zadejte hodnotu key_identity pro ověření uživatele API."
+
+#: src/Form/ImportForm.php:63
+msgid "Enter the key_credential used to authenticate the API user."
+msgstr "Zadejte hodnotu key_credential pro ověření uživatele API."
+
+#: src/Form/ImportForm.php:74
+msgid "Select the item set to which imported items will be assigned."
+msgstr "Vyberte sadu položek, do které budou importované položky přiřazeny."
+
+#: src/Form/ImportForm.php:75
+msgid "Select an item set"
+msgstr "Vyberte sadu položek"
+
+#: src/Form/ImportForm.php:87
+msgid ""
+"Check this if you want the import to exclude media. If not checked, media "
+"will be imported as normal. Note that, after switching this option, you must"
+" take a snapshot and then import or changes will not take effect."
+msgstr ""
+"Zaškrtněte, pokud chcete z importu vyloučit média. Pokud není zaškrtnuto, "
+"média se budou importovat běžným způsobem. Upozorňujeme, že po změně této "
+"volby je nutné pořídit snímek a poté provést import, jinak se změny "
+"neprojeví."
+
+#: src/Form/ImportForm.php:98
+msgid ""
+"Check this if you want the import to exclude item sets. If not checked, item"
+" sets will be imported as normal. Note that, after switching this option, "
+"you must take a snapshot and then import or changes will not take effect."
+msgstr ""
+"Zaškrtněte, pokud chcete z importu vyloučit sady položek. Pokud není "
+"zaškrtnuto, sady položek se budou importovat běžným způsobem. Upozorňujeme, "
+"že po změně této volby je nutné pořídit snímek a poté provést import, jinak "
+"se změny neprojeví."
+
+#: src/Form/ImportForm.php:109
+msgid ""
+"Check this if, during import, you want to keep local resources that were "
+"removed from the remote snapshot. If checked, removed resources will remain "
+"locally but will no longer be managed by this import. If not checked, "
+"removed resources will be deleted locally as normal."
+msgstr ""
+"Zaškrtněte, pokud chcete při importu ponechat lokální zdroje, které byly ze "
+"vzdáleného snímku odebrány. Pokud je zaškrtnuto, odebrané zdroje zůstanou v "
+"lokální instalaci, ale nebudou již spravovány tímto importem. Pokud není "
+"zaškrtnuto, odebrané zdroje budou lokálně smazány běžným způsobem."
+
+#: src/Form/ImportForm.php:120
+msgid ""
+"Check this if you want to add the remote resource's canonical URL to every "
+"imported resource, saved as a value using property "
+"<code>osii:source_resource</code>."
+msgstr ""
+"Zaškrtněte, pokud chcete ke každému importovanému zdroji přidat kanonickou "
+"URL vzdáleného zdroje, uloženou jako hodnotu vlastnosti "
+"<code>osii:source_resource</code>."
+
+#: src/Form/ImportForm.php:132
+msgid ""
+"Enter the URL to the site from which the imported resources are derived. If "
+"entered, this will be added to every imported resource, saved as a value "
+"using property <code>osii:source_site</code>."
+msgstr ""
+"Zadejte URL webu, ze kterého importované zdroje pocházejí. Pokud je zadána, "
+"bude přidána ke každému importovanému zdroji jako hodnota vlastnosti "
+"<code>osii:source_site</code>."
+
+#: src/Form/StopImportForm.php:14
+msgid "Confirm stop import snapshot"
+msgstr "Potvrdit zastavení importu snímku"
+
+#: src/Form/StopSnapshotForm.php:14
+msgid "Confirm stop snapshot"
+msgstr "Potvrdit zastavení snímku"
+
+#: src/Form/DoImportForm.php:14
+msgid "Confirm import snapshot"
+msgstr "Potvrdit import snímku"
+
+#: src/Form/DoSnapshotForm.php:14
+msgid "Confirm take snapshot"
+msgstr "Potvrdit pořízení snímku"

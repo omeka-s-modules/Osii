@@ -3,7 +3,7 @@ namespace Osii\ResourceMapper;
 
 class ResourceSourceUrls extends AbstractResourceMapper
 {
-    public function mapResource(array $localResource, array $remoteResource) : array
+    public function mapResource(array $localResource, array $remoteResource): array
     {
         $mappings = $this->getJob()->getMappings();
         $importEntity = $this->getJob()->getImportEntity();

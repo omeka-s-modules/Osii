@@ -12,7 +12,7 @@ interface ResourceMapperInterface
      * @param array $remoteResource The remote resource JSON-LD
      * @return array The remote resource JSON-LD
      */
-    public function prepareResource(array $remoteResource) : array;
+    public function prepareResource(array $remoteResource): array;
 
     /**
      * Map remote to local resource data for import.
@@ -24,5 +24,5 @@ interface ResourceMapperInterface
      * @param array $remoteResource The remote resource JSON-LD
      * @return array The local resource JSON-LD
      */
-    public function mapResource(array $localResource, array $remoteResource) : array;
+    public function mapResource(array $localResource, array $remoteResource): array;
 }

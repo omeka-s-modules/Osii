@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-18 14:21-0400\n"
+"POT-Creation-Date: 2026-12-22 13:50-0500\n"
 "PO-Revision-Date: 2021-11-24 15:32+0000\n"
 "Last-Translator: Iametza Interaktiboa, 2022\n"
 "Language-Team: Basque (https://app.transifex.com/omeka/teams/14184/eu/)\n"
@@ -316,6 +316,10 @@ msgstr ""
 msgid "Stop the currently running import."
 msgstr "Gelditu une honetan martxan dagoen inportazioa."
 
+#: src/ViewHelper/Osii.php:155 src/ViewHelper/Osii.php:174
+msgid "[Not mapped]"
+msgstr "[Mapaketarik ez]"
+
 #: src/Api/Representation/OsiiImportRepresentation.php:382
 msgid "Not taken"
 msgstr "Hartu gabe"
@@ -341,25 +345,29 @@ msgstr "Inportazioak erro amaiera-puntu egokia eduki behar du"
 msgid "An import must have valid authentication"
 msgstr "Inportazioak autentifikazio egokia eduki behar du"
 
-#: src/ViewHelper/Osii.php:155 src/ViewHelper/Osii.php:174
-msgid "[Not mapped]"
-msgstr "[Mapaketarik ez]"
+#: src/Controller/Admin/ImportController.php:47
+msgid "Import successfully added."
+msgstr "Inportazioa ongi gehitu da."
 
-#: src/Form/DoImportForm.php:14
-msgid "Confirm import snapshot"
-msgstr "Baieztatu argazki inportazioa"
+#: src/Controller/Admin/ImportController.php:140
+msgid "Taking snapshot. This may take a while."
+msgstr "Argazkia ateratzen. Honek denbora iraun dezake."
 
-#: src/Form/StopImportForm.php:14
-msgid "Confirm stop import snapshot"
-msgstr "Baieztatu argazki inportazioa gelditzea"
+#: src/Controller/Admin/ImportController.php:154
+msgid "Stopping snapshot."
+msgstr "Argazkia geratzen."
 
-#: src/Form/DoSnapshotForm.php:14
-msgid "Confirm take snapshot"
-msgstr "Baieztatu argazkia ateratzea"
+#: src/Controller/Admin/ImportController.php:171
+msgid "Importing. This may take a while."
+msgstr "Inportatzen. Honek denbora iraun dezake."
 
-#: src/Form/StopSnapshotForm.php:14
-msgid "Confirm stop snapshot"
-msgstr "Baieztatu argazkia geratzea"
+#: src/Controller/Admin/ImportController.php:185
+msgid "Stopping import."
+msgstr "Inportazioa geratzen."
+
+#: src/Controller/Admin/ImportController.php:200
+msgid "Import successfully deleted."
+msgstr "Inportazioa ongi ezabatu da."
 
 #: src/Form/ImportForm.php:19
 msgid "Enter the label of this import."
@@ -445,26 +453,18 @@ msgid ""
 "using property <code>osii:source_site</code>."
 msgstr ""
 
-#: src/Controller/Admin/ImportController.php:47
-msgid "Import successfully added."
-msgstr "Inportazioa ongi gehitu da."
+#: src/Form/StopImportForm.php:14
+msgid "Confirm stop import snapshot"
+msgstr "Baieztatu argazki inportazioa gelditzea"
 
-#: src/Controller/Admin/ImportController.php:140
-msgid "Taking snapshot. This may take a while."
-msgstr "Argazkia ateratzen. Honek denbora iraun dezake."
+#: src/Form/StopSnapshotForm.php:14
+msgid "Confirm stop snapshot"
+msgstr "Baieztatu argazkia geratzea"
 
-#: src/Controller/Admin/ImportController.php:154
-msgid "Stopping snapshot."
-msgstr "Argazkia geratzen."
+#: src/Form/DoImportForm.php:14
+msgid "Confirm import snapshot"
+msgstr "Baieztatu argazki inportazioa"
 
-#: src/Controller/Admin/ImportController.php:171
-msgid "Importing. This may take a while."
-msgstr "Inportatzen. Honek denbora iraun dezake."
-
-#: src/Controller/Admin/ImportController.php:185
-msgid "Stopping import."
-msgstr "Inportazioa geratzen."
-
-#: src/Controller/Admin/ImportController.php:200
-msgid "Import successfully deleted."
-msgstr "Inportazioa ongi ezabatu da."
+#: src/Form/DoSnapshotForm.php:14
+msgid "Confirm take snapshot"
+msgstr "Baieztatu argazkia ateratzea"
