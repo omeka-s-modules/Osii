@@ -67,20 +67,20 @@ ALTER TABLE osii_item_set ADD CONSTRAINT FK_BA8092CAB6A263D9 FOREIGN KEY (import
 ALTER TABLE osii_item_set ADD CONSTRAINT FK_BA8092CAFD0B0A79 FOREIGN KEY (local_item_set_id) REFERENCES item_set (id) ON DELETE SET NULL;
 SQL;
         $conn = $services->get('Omeka\Connection');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=0;');
-        $conn->exec($sql);
-        $conn->exec('SET FOREIGN_KEY_CHECKS=1;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=0;');
+        $conn->executeStatement($sql);
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=1;');
     }
 
     public function uninstall(ServiceLocatorInterface $services)
     {
         $conn = $services->get('Omeka\Connection');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=0;');
-        $conn->exec('DROP TABLE IF EXISTS osii_media;');
-        $conn->exec('DROP TABLE IF EXISTS osii_item;');
-        $conn->exec('DROP TABLE IF EXISTS osii_item_set;');
-        $conn->exec('DROP TABLE IF EXISTS osii_import;');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=1;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=0;');
+        $conn->executeStatement('DROP TABLE IF EXISTS osii_media;');
+        $conn->executeStatement('DROP TABLE IF EXISTS osii_item;');
+        $conn->executeStatement('DROP TABLE IF EXISTS osii_item_set;');
+        $conn->executeStatement('DROP TABLE IF EXISTS osii_import;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=1;');
     }
 
     public function attachListeners(SharedEventManagerInterface $sharedEventManager)
